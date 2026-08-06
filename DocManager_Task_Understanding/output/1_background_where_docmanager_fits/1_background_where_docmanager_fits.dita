@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE concept
+  PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id_1_background_where_docmanager_fits" xml:lang="en-us">
+   <title>1. Background: Where DocManager Fits</title>
+   <shortdesc>Our overall workflow starts with a document migration process. Source files arrive in a variety</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>DocManager</keyword>
+        <keyword>files</keyword>
+        <keyword>Background</keyword>
+        <keyword>Where</keyword>
+        <keyword>Fits</keyword>
+        <keyword>migration</keyword>
+        <indexterm>DocManager</indexterm>
+        <indexterm>files</indexterm>
+        <indexterm>Background</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname></prodname>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>Our overall workflow starts with a document migration process. Source files arrive in a variety of formats — HTML, DOCX, Markdown, and PDF — and are converted into DITA topics and ditamaps. During this conversion, an AI enrichment layer and the converter itself apply automated fixes and generate suggestions for anything they cannot resolve on their own.</p>
+      <p>Once migration is complete, the output — the generated DITA files, the ditamap, and accompanying log files — is pushed to a repository. DocManager is the next stage in the pipeline: it pulls this output from the repository so that the converted content can be reviewed and cleaned up before it is considered production-ready.</p>
+   </conbody>
+</concept>

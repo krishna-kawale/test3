@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id_5_how_log_data_maps_to_docmanager_s_issue_sections" xml:lang="en-us">
+   <title>5. How Log Data Maps to DocManager's Issue Sections</title>
+   <shortdesc>The numbers in the output summary don't just get displayed as-is — each one (or</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>DocManager</keyword>
+        <keyword>Issues</keyword>
+        <keyword>Total</keyword>
+        <keyword>schema</keyword>
+        <keyword>Data</keyword>
+        <keyword>Maps</keyword>
+        <indexterm>DocManager</indexterm>
+        <indexterm>Issues</indexterm>
+        <indexterm>Total</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname></prodname>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>The numbers in the output summary don't just get displayed as-is — each one (or each type of log entry) maps to a specific section inside DocManager:</p><table frame="all" colsep="1" rowsep="1">
+            <tgroup cols="3">
+               <colspec colname="c1"/>
+               <colspec colname="c2"/>
+               <colspec colname="c3"/>
+               <tbody>
+                  <row>
+                     <entry>
+                        <b>Log Field / Source</b>
+                     </entry>
+                     <entry>
+                        <b>DocManager Section</b>
+                     </entry>
+                     <entry>
+                        <b>Notes</b>
+                     </entry>
+                  </row>
+                  <row>
+                     <entry>Total suggestions (105)</entry>
+                     <entry>Issues → Semantic Issues</entry>
+                     <entry>AI-enrichment suggestions that were not auto-applied; need manual review.</entry>
+                  </row>
+                  <row>
+                     <entry>Total schema warnings (2)</entry>
+                     <entry>Schema Warnings</entry>
+                     <entry>Non-blocking schema deviations; DITA is valid but not ideal.</entry>
+                  </row>
+                  <row>
+                     <entry>Broken links (from logs)</entry>
+                     <entry>Issues → Broken Links</entry>
+                     <entry>Any unresolved xref/href/conref targets found while parsing logs.</entry>
+                  </row>
+                  <row>
+                     <entry>Total schema errors (0)</entry>
+                     <entry>Schema Errors</entry>
+                     <entry>Blocking validation failures. None in this sample job.</entry>
+                  </row>
+                  <row>
+                     <entry>Missing metadata (from logs)</entry>
+                     <entry>Issues → Missing Metadata</entry>
+                     <entry>Topics/maps missing required metadata (e.g. title, id, prolog fields).</entry>
+                  </row>
+               </tbody>
+            </tgroup>
+         </table>
+  </context></taskbody>
+</task>

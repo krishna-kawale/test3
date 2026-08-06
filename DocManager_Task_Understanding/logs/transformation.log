@@ -1,0 +1,334 @@
+================================================================================
+ metR DOCX DocMigrate — TRANSFORMATION REPORT
+================================================================================
+ Source File           : DocManager_Task_Understanding.docx
+ Files Converted       : 1
+ Topics Generated      : 7
+ DITA Maps Generated   : 7
+ Started               : 2026-08-06 11:30:58 UTC
+ Completed             : 2026-08-06 11:32:08 UTC
+ Duration              : 1m 9s
+ Overall Status        : SUCCESS
+--------------------------------------------------------------------------------
+
+[2026-08-06T11:30:58.954137+00:00] conversion_started Conversion started.
+[2026-08-06T11:30:58.957190+00:00] ConversionService class is running.
+[2026-08-06T11:30:58.959808+00:00] detect_docx_toc No TOC styles or field codes detected.
+[2026-08-06T11:30:58.959836+00:00] detect_docx_toc No TOC styles, field codes, or SDT detected.
+[2026-08-06T11:30:58.960001+00:00] PipelineOrchestrator TOC DETECTED = False
+[2026-08-06T11:30:58.960026+00:00] toc_detection Document analysis: No Table of Contents found.
+[2026-08-06T11:30:58.964537+00:00] PipelineOrchestrator Starting conversion pipeline for 'DocManager_Task_Understanding.docx'.
+[2026-08-06T11:30:58.964636+00:00] DocxToHtmlProcessor Converting 'DocManager_Task_Understanding.docx' from DOCX to HTML.
+[2026-08-06T11:30:58.964735+00:00] step_docx_to_html_started Step 1/7: Converting 'DocManager_Task_Understanding.docx' from DOCX to HTML.
+[2026-08-06T11:30:58.968001+00:00] DocxToHtmlProcessor Opening DOCX archive: 'DocManager_Task_Understanding.docx'.
+[2026-08-06T11:30:58.968452+00:00] DocxToHtmlProcessor Reading relationships.
+[2026-08-06T11:30:58.968543+00:00] DocxToHtmlProcessor Parsing relationships from 'word/_rels/document.xml.rels'.
+[2026-08-06T11:30:58.968827+00:00] DocxToHtmlProcessor Extracted 7 relationship(s).
+[2026-08-06T11:30:58.968893+00:00] DocxToHtmlProcessor Extracting media files.
+[2026-08-06T11:30:58.969091+00:00] DocxToHtmlProcessor Copying 0 media file(s).
+[2026-08-06T11:30:58.969164+00:00] DocxToHtmlProcessor Media copy complete -- 0 file(s) exported.
+[2026-08-06T11:30:58.969200+00:00] DocxToHtmlProcessor Reading list numbering definitions.
+[2026-08-06T11:30:58.969222+00:00] DocxToHtmlProcessor Parsing 'word/numbering.xml' for list type map.
+[2026-08-06T11:30:58.969545+00:00] DocxToHtmlProcessor Numbering map built with 2 numId(s).
+[2026-08-06T11:30:58.969566+00:00] DocxToHtmlProcessor Reading 'word/document.xml'.
+[2026-08-06T11:30:58.969682+00:00] DocxToHtmlProcessor Parsing 'word/document.xml' XML structure.
+[2026-08-06T11:30:58.970960+00:00] DocxToHtmlProcessor Processing document body paragraphs for 'DocManager_Task_Understanding.docx'.
+[2026-08-06T11:30:58.972818+00:00] DocxToHtmlProcessor Document body processed — 18 HTML block(s) generated for 'DocManager_Task_Understanding.docx'.
+[2026-08-06T11:30:58.973027+00:00] DocxToHtmlProcessor DOCX to HTML conversion complete.
+[2026-08-06T11:30:58.973169+00:00] step_docx_to_html_complete DOCX-to-HTML conversion complete: 0 image(s) extracted.
+[2026-08-06T11:30:58.977178+00:00] HtmlToDitaNormalizer Normalizing generated HTML for DITA conversion.
+[2026-08-06T11:30:58.977277+00:00] step_normalize_html_started Step 2/7: Normalizing HTML for DITA conversion.
+[2026-08-06T11:30:58.981573+00:00] helper_port.py class is running.
+[2026-08-06T11:30:58.990549+00:00] HtmlToDitaNormalizer HTML normalization complete.
+[2026-08-06T11:30:58.990596+00:00] step_normalize_html_complete HTML normalization complete.
+[2026-08-06T11:30:58.997246+00:00] TopicSplitter Splitting HTML content into topics.
+[2026-08-06T11:30:58.997284+00:00] step_split_topics_started Step 3/7: Splitting document into topics.
+[2026-08-06T11:30:59.004260+00:00] TopicSplitter Found 7 topics.
+[2026-08-06T11:30:59.004304+00:00] topics_split Document split into 7 topic(s).
+[2026-08-06T11:30:59.008938+00:00] TopicWriter Writing topics to .dita files.
+[2026-08-06T11:30:59.009035+00:00] step_write_topics_started Step 4/7: Writing 7 topic(s) to DITA files.
+[2026-08-06T11:30:59.012325+00:00] TopicWriter Starting to write 7 topics.
+[2026-08-06T11:30:59.012560+00:00] TopicWriter Building topic tree hierarchy.
+[2026-08-06T11:30:59.012640+00:00] TopicWriter Building topic tree from 7 flat topic(s).
+[2026-08-06T11:30:59.012690+00:00] TopicWriter Topic tree built — 1 root node(s).
+[2026-08-06T11:30:59.012729+00:00] TopicWriter Assigning output paths to all topics.
+[2026-08-06T11:30:59.012814+00:00] TopicWriter Assigning output paths for 1 node(s).
+[2026-08-06T11:30:59.012900+00:00] TopicWriter Assigning output paths for 6 node(s).
+[2026-08-06T11:30:59.013132+00:00] TopicWriter Assigned path for topic '1. Background: Where DocManager Fits': '1_background_where_docmanager_fits.dita'.
+[2026-08-06T11:30:59.014034+00:00] TopicWriter Assigned path for topic '2. End-to-End Flow': '2_end_to_end_flow.dita'.
+[2026-08-06T11:30:59.015416+00:00] TopicWriter Assigned path for topic '3. Sample Migration Output Summary': '3_sample_migration_output_summary.dita'.
+[2026-08-06T11:30:59.016186+00:00] TopicWriter Assigned path for topic '4. My Task in DocManager': '4_my_task_in_docmanager.dita'.
+[2026-08-06T11:30:59.016341+00:00] TopicWriter Assigned path for topic '5. How Log Data Maps to DocManager's Issue Sections': '5_how_log_data_maps_to_docmanager_s_issue_sections.dita'.
+[2026-08-06T11:30:59.017036+00:00] TopicWriter Assigned path for topic '6. Summary': '6_summary.dita'.
+[2026-08-06T11:30:59.017066+00:00] TopicWriter Path assignment complete for 6 node(s).
+[2026-08-06T11:30:59.017083+00:00] TopicWriter Assigned path for topic 'DocManager Task Understanding': 'DocManager_Task_Understanding.dita'.
+[2026-08-06T11:30:59.017093+00:00] TopicWriter Path assignment complete for 1 node(s).
+[2026-08-06T11:30:59.017106+00:00] TopicWriter Walking topic tree and writing DITA files.
+[2026-08-06T11:30:59.017167+00:00] TopicWriter Writing topic 'DocManager Task Understanding' to .dita file.
+[2026-08-06T11:30:59.017215+00:00] topic_structure Converting HTML fragment to DITA body.
+[2026-08-06T11:30:59.017530+00:00] topic_structure No section headings found — rendering flat body.
+[2026-08-06T11:30:59.017598+00:00] topic_structure Flat DITA body rendered successfully.
+[2026-08-06T11:30:59.017746+00:00] TopicWriter Topic 'DocManager_Task_Understanding.dita' written successfully.
+[2026-08-06T11:30:59.017793+00:00] TopicWriter Writing topic '1. Background: Where DocManager Fits' to .dita file.
+[2026-08-06T11:30:59.017806+00:00] topic_structure Converting HTML fragment to DITA body.
+[2026-08-06T11:30:59.018006+00:00] topic_structure No section headings found — rendering flat body.
+[2026-08-06T11:30:59.018062+00:00] topic_structure Flat DITA body rendered successfully.
+[2026-08-06T11:30:59.018282+00:00] TopicWriter Topic '1_background_where_docmanager_fits.dita' written successfully.
+[2026-08-06T11:30:59.018316+00:00] TopicWriter Writing topic '2. End-to-End Flow' to .dita file.
+[2026-08-06T11:30:59.018329+00:00] topic_structure Converting HTML fragment to DITA body.
+[2026-08-06T11:30:59.018778+00:00] topic_structure No section headings found — rendering flat body.
+[2026-08-06T11:30:59.018890+00:00] topic_structure Flat DITA body rendered successfully.
+[2026-08-06T11:30:59.019171+00:00] TopicWriter Topic '2_end_to_end_flow.dita' written successfully.
+[2026-08-06T11:30:59.019200+00:00] TopicWriter Writing topic '3. Sample Migration Output Summary' to .dita file.
+[2026-08-06T11:30:59.019214+00:00] topic_structure Converting HTML fragment to DITA body.
+[2026-08-06T11:30:59.020052+00:00] topic_structure No section headings found — rendering flat body.
+[2026-08-06T11:30:59.020526+00:00] topic_structure Flat DITA body rendered successfully.
+[2026-08-06T11:30:59.020600+00:00] topic_structure Ensuring <refbody> content is correctly wrapped in a <section> element.
+[2026-08-06T11:30:59.022081+00:00] topic_structure Wrapped <refbody> content in a single <section>.
+[2026-08-06T11:30:59.022345+00:00] TopicWriter Topic '3_sample_migration_output_summary.dita' written successfully.
+[2026-08-06T11:30:59.022376+00:00] TopicWriter Writing topic '4. My Task in DocManager' to .dita file.
+[2026-08-06T11:30:59.022391+00:00] topic_structure Converting HTML fragment to DITA body.
+[2026-08-06T11:30:59.022751+00:00] topic_structure No section headings found — rendering flat body.
+[2026-08-06T11:30:59.022923+00:00] topic_structure Flat DITA body rendered successfully.
+[2026-08-06T11:30:59.023183+00:00] TopicWriter Topic '4_my_task_in_docmanager.dita' written successfully.
+[2026-08-06T11:30:59.023213+00:00] TopicWriter Writing topic '5. How Log Data Maps to DocManager's Issue Sections' to .dita file.
+[2026-08-06T11:30:59.023228+00:00] topic_structure Converting HTML fragment to DITA body.
+[2026-08-06T11:30:59.024117+00:00] topic_structure No section headings found — rendering flat body.
+[2026-08-06T11:30:59.024590+00:00] topic_structure Flat DITA body rendered successfully.
+[2026-08-06T11:30:59.024705+00:00] topic_structure Ensuring <refbody> content is correctly wrapped in a <section> element.
+[2026-08-06T11:30:59.026203+00:00] topic_structure Wrapped <refbody> content in a single <section>.
+[2026-08-06T11:30:59.026783+00:00] TopicWriter Topic '5_how_log_data_maps_to_docmanager_s_issue_sections.dita' written successfully.
+[2026-08-06T11:30:59.026815+00:00] TopicWriter Writing topic '6. Summary' to .dita file.
+[2026-08-06T11:30:59.026834+00:00] topic_structure Converting HTML fragment to DITA body.
+[2026-08-06T11:30:59.027037+00:00] topic_structure No section headings found — rendering flat body.
+[2026-08-06T11:30:59.027101+00:00] topic_structure Flat DITA body rendered successfully.
+[2026-08-06T11:30:59.027397+00:00] TopicWriter Topic '6_summary.dita' written successfully.
+[2026-08-06T11:30:59.027428+00:00] TopicWriter All 7 topic file(s) written successfully.
+[2026-08-06T11:30:59.027443+00:00] topics_written DTD classification and topic writing complete: 7 DITA file(s) generated.
+[2026-08-06T11:30:59.030456+00:00] TopicWriter Finished writing .dita files.
+[2026-08-06T11:30:59.030646+00:00] step_write_topics_complete DITA topic files written: 7 file(s) generated.
+[2026-08-06T11:30:59.033916+00:00] DitaMapBuilder Generating DITAMAP file.
+[2026-08-06T11:30:59.034027+00:00] step_ditamap_started Step 5/7: Generating DITAMAP structure.
+[2026-08-06T11:30:59.040566+00:00] DitaMapBuilder DITAMAP generation complete.
+[2026-08-06T11:30:59.040606+00:00] step_ditamap_complete DITAMAP generation complete: 7 map file(s) created.
+[2026-08-06T11:30:59.043837+00:00] postflight_started Postflight processing started.
+[2026-08-06T11:30:59.047125+00:00] DitaPostProcessor Post-processing all generated DITA files.
+[2026-08-06T11:30:59.047226+00:00] step_post_process_started Step 6/7: Post-processing DITA files (image paths, cross-references, DTD headers).
+[2026-08-06T11:30:59.052329+00:00] post_process_files_started Post-processing 7 DITA file(s) and 7 DITAMAP file(s).
+[2026-08-06T11:30:59.055825+00:00] DitaPostProcessor Starting EMF->image conversion.
+[2026-08-06T11:30:59.056084+00:00] DitaPostProcessor No EMF files converted (none found or all failed).
+[2026-08-06T11:30:59.060269+00:00] post_process_files_complete Post-processing complete: image paths, cross-references, and DTD headers applied to 7 file(s).
+[2026-08-06T11:30:59.063673+00:00] DitaPostProcessor Post-processing complete.
+[2026-08-06T11:30:59.063803+00:00] step_post_process_complete Post-processing complete.
+[2026-08-06T11:30:59.067155+00:00] PipelineOrchestrator Running concept reclassification pass on topic files.
+[2026-08-06T11:30:59.067290+00:00] PipelineOrchestrator Concept reclassification complete — no files required updating.
+[2026-08-06T11:30:59.067355+00:00] HyperlinkResolver Resolving internal hyperlinks.
+[2026-08-06T11:30:59.067537+00:00] step_hyperlinks_started Step 6.5/7: Resolving internal hyperlinks.
+[2026-08-06T11:30:59.070896+00:00] HyperlinkResolver Resolving internal hyperlinks in 7 DITA file(s).
+[2026-08-06T11:30:59.072991+00:00] HyperlinkResolver Hyperlink resolution complete -- no anchor xrefs required updating.
+[2026-08-06T11:30:59.073023+00:00] HyperlinkResolver Hyperlink resolution complete.
+[2026-08-06T11:30:59.073038+00:00] step_hyperlinks_complete Hyperlink resolution complete.
+[2026-08-06T11:30:59.077587+00:00] PipelineOrchestrator Running DTD compliance validation on all output files.
+[2026-08-06T11:30:59.077701+00:00] step_validation_started Step 7/7: Running DTD compliance validation on all output files.
+[2026-08-06T11:30:59.081713+00:00] DitaDtdValidator Starting DTD structural compliance check for all output files.
+[2026-08-06T11:30:59.083824+00:00] DitaDtdValidator [PASS] '1_background_where_docmanager_fits.dita' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083854+00:00] DitaDtdValidator [PASS] '2_end_to_end_flow.dita' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083866+00:00] DitaDtdValidator [PASS] '3_sample_migration_output_summary.dita' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083876+00:00] DitaDtdValidator [PASS] '4_my_task_in_docmanager.dita' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083886+00:00] DitaDtdValidator [PASS] '5_how_log_data_maps_to_docmanager_s_issue_sections.dita' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083895+00:00] DitaDtdValidator [PASS] '6_summary.dita' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083905+00:00] DitaDtdValidator [PASS] 'DocManager_Task_Understanding.dita' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083914+00:00] DitaDtdValidator [PASS] '1_background_where_docmanager_fits_map.ditamap' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083925+00:00] DitaDtdValidator [PASS] '2_end_to_end_flow_map.ditamap' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083933+00:00] DitaDtdValidator [PASS] '3_sample_migration_output_summary_map.ditamap' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083942+00:00] DitaDtdValidator [PASS] '4_my_task_in_docmanager_map.ditamap' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083951+00:00] DitaDtdValidator [PASS] '5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083961+00:00] DitaDtdValidator [PASS] '6_summary_map.ditamap' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083970+00:00] DitaDtdValidator [PASS] 'docmanager_task_understanding.ditamap' - This file is following DTD-compliant structure.
+[2026-08-06T11:30:59.083981+00:00] DitaDtdValidator All 14 output file(s) are following DTD-compliant structure.
+[2026-08-06T11:30:59.084592+00:00] DitaDtdValidator DTD validation summary generated.
+[2026-08-06T11:30:59.084618+00:00] step_validation_complete DTD validation complete: 14 file(s) checked.
+[2026-08-06T11:30:59.087505+00:00] PipelineOrchestrator Successfully converted 'DocManager_Task_Understanding.docx'.
+[2026-08-06T11:30:59.087613+00:00] pipeline_complete Conversion pipeline complete: 7 topic(s), 7 DITA file(s), 7 DITAMAP file(s), 0 image(s).
+[2026-08-06T11:30:59.092657+00:00] ConversionService class completed successfully.
+[2026-08-06T11:30:59.092695+00:00] SchematronService Starting Schematron validation.
+[2026-08-06T11:30:59.093671+00:00] schematron_file_processing Validating '1_background_where_docmanager_fits.dita'.
+[2026-08-06T11:30:59.097953+00:00] DITA2Validator Validating 1_background_where_docmanager_fits.dita [concept] through 4 gate(s).
+[2026-08-06T11:30:59.098632+00:00] SchematronCompiler Compiling concept_validation.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:30:59.110790+00:00] SchematronCompiler Compiled concept_validation.sch -> tmpmkyge943_step3_validator.xsl
+[2026-08-06T11:30:59.115957+00:00] SchematronCompiler Compiling concept_structural_rules.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:30:59.134260+00:00] SchematronCompiler Compiled concept_structural_rules.sch -> tmpb2rd5kpd_step3_validator.xsl
+[2026-08-06T11:30:59.151879+00:00] SchematronCompiler Compiling DITA2_content_model.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:30:59.225533+00:00] SchematronCompiler Compiled DITA2_content_model.sch -> tmpfpk722ym_step3_validator.xsl
+[2026-08-06T11:30:59.426955+00:00] SchematronCompiler Compiling DITA2_element_attributes.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:30:59.756577+00:00] SchematronCompiler Compiled DITA2_element_attributes.sch -> tmp9pwyvwda_step3_validator.xsl
+[2026-08-06T11:31:02.606247+00:00] DITA2Validator Validated 1_background_where_docmanager_fits.dita: 1 error(s), 0 warning(s).
+[2026-08-06T11:31:02.606337+00:00] schematron_file_processing Validating '1_background_where_docmanager_fits_map.ditamap'.
+[2026-08-06T11:31:02.611361+00:00] DITA2Validator Validating 1_background_where_docmanager_fits_map.ditamap [map] through 4 gate(s).
+[2026-08-06T11:31:02.611891+00:00] SchematronCompiler Compiling map_validation.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:31:02.622108+00:00] SchematronCompiler Compiled map_validation.sch -> tmp714btecb_step3_validator.xsl
+[2026-08-06T11:31:02.627924+00:00] SchematronCompiler Compiling map_structural_rules.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:31:02.641276+00:00] SchematronCompiler Compiled map_structural_rules.sch -> tmpwmke_zfe_step3_validator.xsl
+[2026-08-06T11:31:05.072368+00:00] DITA2Validator Validated 1_background_where_docmanager_fits_map.ditamap: 2 error(s), 0 warning(s).
+[2026-08-06T11:31:05.072452+00:00] schematron_file_processing Validating '2_end_to_end_flow.dita'.
+[2026-08-06T11:31:05.076360+00:00] DITA2Validator Validating 2_end_to_end_flow.dita [concept] through 4 gate(s).
+[2026-08-06T11:31:07.647939+00:00] DITA2Validator Validated 2_end_to_end_flow.dita: 1 error(s), 0 warning(s).
+[2026-08-06T11:31:07.648016+00:00] schematron_file_processing Validating '2_end_to_end_flow_map.ditamap'.
+[2026-08-06T11:31:07.651863+00:00] DITA2Validator Validating 2_end_to_end_flow_map.ditamap [map] through 4 gate(s).
+[2026-08-06T11:31:10.014389+00:00] DITA2Validator Validated 2_end_to_end_flow_map.ditamap: 2 error(s), 0 warning(s).
+[2026-08-06T11:31:10.014472+00:00] schematron_file_processing Validating '3_sample_migration_output_summary.dita'.
+[2026-08-06T11:31:10.018599+00:00] DITA2Validator Validating 3_sample_migration_output_summary.dita [reference] through 4 gate(s).
+[2026-08-06T11:31:10.019123+00:00] SchematronCompiler Compiling reference_validation.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:31:10.028183+00:00] SchematronCompiler Compiled reference_validation.sch -> tmpxa7cdqiu_step3_validator.xsl
+[2026-08-06T11:31:10.035418+00:00] SchematronCompiler Compiling reference_structural_rules.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:31:10.054789+00:00] SchematronCompiler Compiled reference_structural_rules.sch -> tmpq6favt3d_step3_validator.xsl
+[2026-08-06T11:31:12.526981+00:00] DITA2Validator Validated 3_sample_migration_output_summary.dita: 3 error(s), 1 warning(s).
+[2026-08-06T11:31:12.527144+00:00] schematron_file_processing Validating '3_sample_migration_output_summary_map.ditamap'.
+[2026-08-06T11:31:12.532622+00:00] DITA2Validator Validating 3_sample_migration_output_summary_map.ditamap [map] through 4 gate(s).
+[2026-08-06T11:31:14.666297+00:00] DITA2Validator Validated 3_sample_migration_output_summary_map.ditamap: 2 error(s), 0 warning(s).
+[2026-08-06T11:31:14.666380+00:00] schematron_file_processing Validating '4_my_task_in_docmanager.dita'.
+[2026-08-06T11:31:14.671497+00:00] DITA2Validator Validating 4_my_task_in_docmanager.dita [concept] through 4 gate(s).
+[2026-08-06T11:31:17.079733+00:00] DITA2Validator Validated 4_my_task_in_docmanager.dita: 1 error(s), 0 warning(s).
+[2026-08-06T11:31:17.079841+00:00] schematron_file_processing Validating '4_my_task_in_docmanager_map.ditamap'.
+[2026-08-06T11:31:17.083455+00:00] DITA2Validator Validating 4_my_task_in_docmanager_map.ditamap [map] through 4 gate(s).
+[2026-08-06T11:31:19.405843+00:00] DITA2Validator Validated 4_my_task_in_docmanager_map.ditamap: 2 error(s), 0 warning(s).
+[2026-08-06T11:31:19.405925+00:00] schematron_file_processing Validating '5_how_log_data_maps_to_docmanager_s_issue_sections.dita'.
+[2026-08-06T11:31:19.409992+00:00] DITA2Validator Validating 5_how_log_data_maps_to_docmanager_s_issue_sections.dita [reference] through 4 gate(s).
+[2026-08-06T11:31:21.798349+00:00] DITA2Validator Validated 5_how_log_data_maps_to_docmanager_s_issue_sections.dita: 4 error(s), 1 warning(s).
+[2026-08-06T11:31:21.798432+00:00] schematron_file_processing Validating '5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap'.
+[2026-08-06T11:31:21.802627+00:00] DITA2Validator Validating 5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap [map] through 4 gate(s).
+[2026-08-06T11:31:24.076234+00:00] DITA2Validator Validated 5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap: 2 error(s), 0 warning(s).
+[2026-08-06T11:31:24.076317+00:00] schematron_file_processing Validating '6_summary.dita'.
+[2026-08-06T11:31:24.081838+00:00] DITA2Validator Validating 6_summary.dita [concept] through 4 gate(s).
+[2026-08-06T11:31:26.838789+00:00] DITA2Validator Validated 6_summary.dita: 1 error(s), 0 warning(s).
+[2026-08-06T11:31:26.838895+00:00] schematron_file_processing Validating '6_summary_map.ditamap'.
+[2026-08-06T11:31:26.842543+00:00] DITA2Validator Validating 6_summary_map.ditamap [map] through 4 gate(s).
+[2026-08-06T11:31:29.145288+00:00] DITA2Validator Validated 6_summary_map.ditamap: 2 error(s), 0 warning(s).
+[2026-08-06T11:31:29.145366+00:00] schematron_file_processing Validating 'DocManager_Task_Understanding.dita'.
+[2026-08-06T11:31:29.149219+00:00] DITA2Validator Validating DocManager_Task_Understanding.dita [concept] through 4 gate(s).
+[2026-08-06T11:31:31.445543+00:00] DITA2Validator Validated DocManager_Task_Understanding.dita: 0 error(s), 0 warning(s).
+[2026-08-06T11:31:31.445622+00:00] schematron_file_processing Validating 'docmanager_task_understanding.ditamap'.
+[2026-08-06T11:31:31.449166+00:00] DITA2Validator Validating docmanager_task_understanding.ditamap [map] through 4 gate(s).
+[2026-08-06T11:31:33.816185+00:00] DITA2Validator Validated docmanager_task_understanding.ditamap: 13 error(s), 0 warning(s).
+[2026-08-06T11:31:33.816264+00:00] schematron_completed Schematron validation complete.
+[2026-08-06T11:31:33.821485+00:00] SchematronReportWriter Building Schematron TXT report.
+[2026-08-06T11:31:33.822132+00:00] SchematronReportWriter Schematron TXT report generated (36 errors, 2 warnings across 14 files).
+[2026-08-06T11:31:33.826616+00:00] SchematronReportWriter CSV report saved: schematron.csv  (38 rows: 36 errors, 2 warnings)
+[2026-08-06T11:31:33.826882+00:00] SchematronService Schematron validation complete: 36 error(s), 2 warning(s).
+[2026-08-06T11:31:33.826918+00:00] XsltService Starting XSLT transformation.
+[2026-08-06T11:31:33.826932+00:00] transformation_started XSLT transformation started.
+[2026-08-06T11:31:33.874135+00:00] xslt_file_fixing Transforming '1_background_where_docmanager_fits.dita'.
+[2026-08-06T11:31:33.877971+00:00] DitaTransformer Transforming 1_background_where_docmanager_fits.dita [concept] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.883242+00:00] DitaTransformer Written: 1_background_where_docmanager_fits.dita  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.883292+00:00] xslt_file_fixing Transforming '1_background_where_docmanager_fits_map.ditamap'.
+[2026-08-06T11:31:33.888402+00:00] DitaTransformer Transforming 1_background_where_docmanager_fits_map.ditamap [map] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.892625+00:00] DitaTransformer Written: 1_background_where_docmanager_fits_map.ditamap  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.892677+00:00] xslt_file_fixing Transforming '2_end_to_end_flow.dita'.
+[2026-08-06T11:31:33.899007+00:00] DitaTransformer Transforming 2_end_to_end_flow.dita [concept] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.903986+00:00] DitaTransformer Written: 2_end_to_end_flow.dita  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.904033+00:00] xslt_file_fixing Transforming '2_end_to_end_flow_map.ditamap'.
+[2026-08-06T11:31:33.908027+00:00] DitaTransformer Transforming 2_end_to_end_flow_map.ditamap [map] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.912091+00:00] DitaTransformer Written: 2_end_to_end_flow_map.ditamap  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.912135+00:00] xslt_file_fixing Transforming '3_sample_migration_output_summary.dita'.
+[2026-08-06T11:31:33.915421+00:00] DitaTransformer Transforming 3_sample_migration_output_summary.dita [reference] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.921648+00:00] DitaTransformer Written: 3_sample_migration_output_summary.dita  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.921696+00:00] xslt_file_fixing Transforming '3_sample_migration_output_summary_map.ditamap'.
+[2026-08-06T11:31:33.925138+00:00] DitaTransformer Transforming 3_sample_migration_output_summary_map.ditamap [map] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.928943+00:00] DitaTransformer Written: 3_sample_migration_output_summary_map.ditamap  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.928984+00:00] xslt_file_fixing Transforming '4_my_task_in_docmanager.dita'.
+[2026-08-06T11:31:33.932418+00:00] DitaTransformer Transforming 4_my_task_in_docmanager.dita [concept] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.937402+00:00] DitaTransformer Written: 4_my_task_in_docmanager.dita  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.937450+00:00] xslt_file_fixing Transforming '4_my_task_in_docmanager_map.ditamap'.
+[2026-08-06T11:31:33.943260+00:00] DitaTransformer Transforming 4_my_task_in_docmanager_map.ditamap [map] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.947451+00:00] DitaTransformer Written: 4_my_task_in_docmanager_map.ditamap  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.947497+00:00] xslt_file_fixing Transforming '5_how_log_data_maps_to_docmanager_s_issue_sections.dita'.
+[2026-08-06T11:31:33.950967+00:00] DitaTransformer Transforming 5_how_log_data_maps_to_docmanager_s_issue_sections.dita [reference] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.957478+00:00] DitaTransformer Written: 5_how_log_data_maps_to_docmanager_s_issue_sections.dita  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.957528+00:00] xslt_file_fixing Transforming '5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap'.
+[2026-08-06T11:31:33.960725+00:00] DitaTransformer Transforming 5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap [map] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.964617+00:00] DitaTransformer Written: 5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.964661+00:00] xslt_file_fixing Transforming '6_summary.dita'.
+[2026-08-06T11:31:33.970371+00:00] DitaTransformer Transforming 6_summary.dita [concept] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.974981+00:00] DitaTransformer Written: 6_summary.dita  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.975027+00:00] xslt_file_fixing Transforming '6_summary_map.ditamap'.
+[2026-08-06T11:31:33.981273+00:00] DitaTransformer Transforming 6_summary_map.ditamap [map] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.985550+00:00] DitaTransformer Written: 6_summary_map.ditamap  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.985600+00:00] xslt_file_fixing Transforming 'DocManager_Task_Understanding.dita'.
+[2026-08-06T11:31:33.989235+00:00] DitaTransformer Transforming DocManager_Task_Understanding.dita [concept] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:33.993986+00:00] DitaTransformer Written: DocManager_Task_Understanding.dita  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:33.994039+00:00] xslt_file_fixing Transforming 'docmanager_task_understanding.ditamap'.
+[2026-08-06T11:31:33.999924+00:00] DitaTransformer Transforming docmanager_task_understanding.ditamap [map] through 5 fixed step(s) + 1 doc-type step.
+[2026-08-06T11:31:34.005336+00:00] DitaTransformer Written: docmanager_task_understanding.ditamap  (0 error(s) captured during pipeline).
+[2026-08-06T11:31:34.006125+00:00] XsltReportWriter Building XSLT TXT report.
+[2026-08-06T11:31:34.006377+00:00] XsltReportWriter XSLT TXT report generated (14 succeeded, 0 failed, 0 errors across 14 files).
+[2026-08-06T11:31:34.008090+00:00] XsltReportWriter CSV report saved: xslt.csv  (14 succeeded, 0 failed across 14 files)
+[2026-08-06T11:31:34.008327+00:00] XsltService XSLT transformation complete: 14 succeeded, 0 failed.
+[2026-08-06T11:31:34.008355+00:00] transformation_completed XSLT transformation completed (status=completed).
+[2026-08-06T11:31:34.013039+00:00] SchematronService Starting Schematron validation on transformed output.
+[2026-08-06T11:31:34.014625+00:00] schematron_file_processing Validating '1_background_where_docmanager_fits.dita'.
+[2026-08-06T11:31:34.020846+00:00] DITA2Validator Validating 1_background_where_docmanager_fits.dita [concept] through 4 gate(s).
+[2026-08-06T11:31:34.021371+00:00] SchematronCompiler Compiling concept_validation.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:31:34.032501+00:00] SchematronCompiler Compiled concept_validation.sch -> tmpbts_s4ix_step3_validator.xsl
+[2026-08-06T11:31:34.037621+00:00] SchematronCompiler Compiling concept_structural_rules.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:31:34.053991+00:00] SchematronCompiler Compiled concept_structural_rules.sch -> tmpcowra7rj_step3_validator.xsl
+[2026-08-06T11:31:34.071044+00:00] SchematronCompiler Compiling DITA2_content_model.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:31:34.144195+00:00] SchematronCompiler Compiled DITA2_content_model.sch -> tmp5o8y207c_step3_validator.xsl
+[2026-08-06T11:31:34.436175+00:00] SchematronCompiler Compiling DITA2_element_attributes.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:31:34.828178+00:00] SchematronCompiler Compiled DITA2_element_attributes.sch -> tmpj8ja5zno_step3_validator.xsl
+[2026-08-06T11:31:37.225465+00:00] DITA2Validator Validated 1_background_where_docmanager_fits.dita: 0 error(s), 0 warning(s).
+[2026-08-06T11:31:37.225575+00:00] schematron_file_processing Validating '1_background_where_docmanager_fits_map.ditamap'.
+[2026-08-06T11:31:37.229786+00:00] DITA2Validator Validating 1_background_where_docmanager_fits_map.ditamap [map] through 4 gate(s).
+[2026-08-06T11:31:37.230478+00:00] SchematronCompiler Compiling map_validation.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:31:37.239885+00:00] SchematronCompiler Compiled map_validation.sch -> tmp78ieaney_step3_validator.xsl
+[2026-08-06T11:31:37.245001+00:00] SchematronCompiler Compiling map_structural_rules.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:31:37.258311+00:00] SchematronCompiler Compiled map_structural_rules.sch -> tmptaa6op37_step3_validator.xsl
+[2026-08-06T11:31:39.686092+00:00] DITA2Validator Validated 1_background_where_docmanager_fits_map.ditamap: 1 error(s), 0 warning(s).
+[2026-08-06T11:31:39.686173+00:00] schematron_file_processing Validating '2_end_to_end_flow.dita'.
+[2026-08-06T11:31:39.689884+00:00] DITA2Validator Validating 2_end_to_end_flow.dita [concept] through 4 gate(s).
+[2026-08-06T11:31:42.024399+00:00] DITA2Validator Validated 2_end_to_end_flow.dita: 0 error(s), 0 warning(s).
+[2026-08-06T11:31:42.024481+00:00] schematron_file_processing Validating '2_end_to_end_flow_map.ditamap'.
+[2026-08-06T11:31:42.028218+00:00] DITA2Validator Validating 2_end_to_end_flow_map.ditamap [map] through 4 gate(s).
+[2026-08-06T11:31:44.481621+00:00] DITA2Validator Validated 2_end_to_end_flow_map.ditamap: 1 error(s), 0 warning(s).
+[2026-08-06T11:31:44.481707+00:00] schematron_file_processing Validating '3_sample_migration_output_summary.dita'.
+[2026-08-06T11:31:44.485624+00:00] DITA2Validator Validating 3_sample_migration_output_summary.dita [reference] through 4 gate(s).
+[2026-08-06T11:31:44.486397+00:00] SchematronCompiler Compiling reference_validation.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:31:44.495342+00:00] SchematronCompiler Compiled reference_validation.sch -> tmpief2k0hp_step3_validator.xsl
+[2026-08-06T11:31:44.501433+00:00] SchematronCompiler Compiling reference_structural_rules.sch via ISO Schematron 3-step pipeline.
+[2026-08-06T11:31:44.518208+00:00] SchematronCompiler Compiled reference_structural_rules.sch -> tmpstxlpf11_step3_validator.xsl
+[2026-08-06T11:31:46.660535+00:00] DITA2Validator Validated 3_sample_migration_output_summary.dita: 0 error(s), 0 warning(s).
+[2026-08-06T11:31:46.660614+00:00] schematron_file_processing Validating '3_sample_migration_output_summary_map.ditamap'.
+[2026-08-06T11:31:46.664179+00:00] DITA2Validator Validating 3_sample_migration_output_summary_map.ditamap [map] through 4 gate(s).
+[2026-08-06T11:31:48.805963+00:00] DITA2Validator Validated 3_sample_migration_output_summary_map.ditamap: 1 error(s), 0 warning(s).
+[2026-08-06T11:31:48.806038+00:00] schematron_file_processing Validating '4_my_task_in_docmanager.dita'.
+[2026-08-06T11:31:48.811505+00:00] DITA2Validator Validating 4_my_task_in_docmanager.dita [concept] through 4 gate(s).
+[2026-08-06T11:31:51.193316+00:00] DITA2Validator Validated 4_my_task_in_docmanager.dita: 0 error(s), 0 warning(s).
+[2026-08-06T11:31:51.193390+00:00] schematron_file_processing Validating '4_my_task_in_docmanager_map.ditamap'.
+[2026-08-06T11:31:51.197353+00:00] DITA2Validator Validating 4_my_task_in_docmanager_map.ditamap [map] through 4 gate(s).
+[2026-08-06T11:31:53.523140+00:00] DITA2Validator Validated 4_my_task_in_docmanager_map.ditamap: 1 error(s), 0 warning(s).
+[2026-08-06T11:31:53.523221+00:00] schematron_file_processing Validating '5_how_log_data_maps_to_docmanager_s_issue_sections.dita'.
+[2026-08-06T11:31:53.528617+00:00] DITA2Validator Validating 5_how_log_data_maps_to_docmanager_s_issue_sections.dita [reference] through 4 gate(s).
+[2026-08-06T11:31:55.895238+00:00] DITA2Validator Validated 5_how_log_data_maps_to_docmanager_s_issue_sections.dita: 0 error(s), 0 warning(s).
+[2026-08-06T11:31:55.895311+00:00] schematron_file_processing Validating '5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap'.
+[2026-08-06T11:31:55.898996+00:00] DITA2Validator Validating 5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap [map] through 4 gate(s).
+[2026-08-06T11:31:58.397430+00:00] DITA2Validator Validated 5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap: 1 error(s), 0 warning(s).
+[2026-08-06T11:31:58.397514+00:00] schematron_file_processing Validating '6_summary.dita'.
+[2026-08-06T11:31:58.403377+00:00] DITA2Validator Validating 6_summary.dita [concept] through 4 gate(s).
+[2026-08-06T11:32:00.912783+00:00] DITA2Validator Validated 6_summary.dita: 0 error(s), 0 warning(s).
+[2026-08-06T11:32:00.912872+00:00] schematron_file_processing Validating '6_summary_map.ditamap'.
+[2026-08-06T11:32:00.916796+00:00] DITA2Validator Validating 6_summary_map.ditamap [map] through 4 gate(s).
+[2026-08-06T11:32:03.584634+00:00] DITA2Validator Validated 6_summary_map.ditamap: 1 error(s), 0 warning(s).
+[2026-08-06T11:32:03.584710+00:00] schematron_file_processing Validating 'DocManager_Task_Understanding.dita'.
+[2026-08-06T11:32:03.590694+00:00] DITA2Validator Validating DocManager_Task_Understanding.dita [concept] through 4 gate(s).
+[2026-08-06T11:32:05.910862+00:00] DITA2Validator Validated DocManager_Task_Understanding.dita: 0 error(s), 0 warning(s).
+[2026-08-06T11:32:05.910937+00:00] schematron_file_processing Validating 'docmanager_task_understanding.ditamap'.
+[2026-08-06T11:32:05.914737+00:00] DITA2Validator Validating docmanager_task_understanding.ditamap [map] through 4 gate(s).
+[2026-08-06T11:32:08.765419+00:00] DITA2Validator Validated docmanager_task_understanding.ditamap: 0 error(s), 0 warning(s).
+[2026-08-06T11:32:08.765494+00:00] schematron_completed Schematron validation complete.
+[2026-08-06T11:32:08.770392+00:00] SchematronReportWriter Building Schematron TXT report.
+[2026-08-06T11:32:08.770886+00:00] SchematronReportWriter Schematron TXT report generated (6 errors, 0 warnings across 14 files).
+[2026-08-06T11:32:08.771839+00:00] SchematronReportWriter CSV report saved: post_xslt_schematron.csv  (6 rows: 6 errors, 0 warnings)
+[2026-08-06T11:32:08.772078+00:00] SchematronService Post-XSLT Schematron validation complete: 6 error(s), 0 warning(s).
+[2026-08-06T11:32:08.772110+00:00] postflight_completed Postflight processing completed.
+
+ Success: Content transformation completed successfully.
+================================================================================

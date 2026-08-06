@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE concept
+  PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="DocManager_Task_Understanding" xml:lang="en-us">
+   <title>DocManager Task Understanding</title>
+   <shortdesc>DocManager — Log Analysis &amp; Issue Categorization</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>DocManager</keyword>
+        <keyword>Understanding</keyword>
+        <keyword>Task</keyword>
+        <keyword>Analysis</keyword>
+        <keyword>Issue</keyword>
+        <keyword>Categorization</keyword>
+        <indexterm>DocManager</indexterm>
+        <indexterm>Understanding</indexterm>
+        <indexterm>Task</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname></prodname>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <p>
+         <b>DocManager — Log Analysis &amp; Issue Categorization</b>
+      </p>
+      <p>My Understanding of the Project and My Role in It</p>
+   </conbody>
+</concept>

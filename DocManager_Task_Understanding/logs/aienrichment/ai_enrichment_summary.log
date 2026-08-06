@@ -1,0 +1,63 @@
+metR DOCX DocMigrate — AI ENRICHMENT REPORT
+================================================================================
+ DITA OUTPUT               : transformed output
+ Total Files               : 14 (7 DITA, 7 DITAMAP)
+ Topics Reclassified       : 4
+ Shortdescs Generated      : 7
+ Metadata Generated        : 7
+ Alt Text Filled           : 0 of 0 images
+ Author Suggestions        : 12 (all pending review)
+ AI Enrichment Mode        : AI available for this run
+ Overall Status            : WARNING (issues remain — manual review required)
+--------------------------------------------------------------------------------
+
+PRE-CLEAN CORRECTIONS APPLIED
+--------------------------------------------------------------------------------
+ Structural Pre-fixes       : 0 files modified, 0 failed
+ Zone 1 Auto-fixes         : 0 applied
+--------------------------------------------------------------------------------
+
+POST ENRICHMENT & VALIDATION (4-gate DITA 2.x validation)
+--------------------------------------------------------------------------------
+ Files validated           : 14
+ Files with violations     : 6
+ Total violations          : 6  (6 ERROR, 0 WARNING)
+   Gate 1 (vocabulary)     : 0
+   Gate 2 (structure)      : 6
+   Gate 3 (content model)  : 0
+   Gate 4 (attributes)     : 0
+ Fix passes applied        : Pass 1 — none
+--------------------------------------------------------------------------------
+ MANUAL ACTION REQUIRED — please review before packaging
+--------------------------------------------------------------------------------
+
+ 1. Add product name to all 7 files            [HIGH PRIORITY]
+    No product name could be determined automatically.
+    Every topic's <prodname> field is currently empty.
+
+ 2. Review 12 pending author suggestions before final packaging:
+      dtd_violation                   6
+      missing_steps                   4
+      table_missing_title             2
+
+ 3. 2 structural issues remain open after enrichment:
+      missing_steps                   4
+      table_missing_title             2
+
+--------------------------------------------------------------------------------
+
+SUPPORTING REPORTS (aienrichment folder)
+--------------------------------------------------------------------------------
+ File                                Contents
+--------------------------------------------------------------------------------
+ pre_enrichment.json                 File inventory, structural-issue scan, and
+                                      initial 4-gate DITA validation.
+ post_enrichment.json                Full per-file enrichment results, quality
+                                      metrics and validation fixes.
+ author_suggestions.json             All 12 author suggestions listed above,
+                                      with file, line, and suggested fix.
+ topic_inference_map.json            Per-topic classification detail — type,
+                                      confidence, and reasoning for every file.
+ ai_enrichment_full.log              Full technical run log (all layers, all
+                                      files) — for troubleshooting use only.
+--------------------------------------------------------------------------------

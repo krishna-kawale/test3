@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA 2.x Map//EN" "map.dtd">
+<map id="docmanager_task_understanding" xml:lang="en-us">
+   <title>DocManager Task Understanding</title>
+   <topicmeta>
+      <critdates>
+         <created date="2026-08-06"/>
+         <revised modified="2026-08-06"/>
+      </critdates>
+   </topicmeta>
+   <topicref href="DocManager_Task_Understanding.dita"><topicmeta><navtitle>DocManager Task Understanding</navtitle></topicmeta></topicref>
+   <topicref href="1_background_where_docmanager_fits_map.ditamap" format="ditamap"><topicmeta><navtitle>1. Background: Where DocManager Fits</navtitle></topicmeta></topicref>
+   <topicref href="2_end_to_end_flow_map.ditamap" format="ditamap"><topicmeta><navtitle>2. End-to-End Flow</navtitle></topicmeta></topicref>
+   <topicref href="3_sample_migration_output_summary_map.ditamap" format="ditamap"><topicmeta><navtitle>3. Sample Migration Output Summary</navtitle></topicmeta></topicref>
+   <topicref href="4_my_task_in_docmanager_map.ditamap" format="ditamap"><topicmeta><navtitle>4. My Task in DocManager</navtitle></topicmeta></topicref>
+   <topicref href="5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap" format="ditamap"><topicmeta><navtitle>5. How Log Data Maps to DocManager's Issue Sections</navtitle></topicmeta></topicref>
+   <topicref href="6_summary_map.ditamap" format="ditamap"><topicmeta><navtitle>6. Summary</navtitle></topicmeta></topicref>
+</map>

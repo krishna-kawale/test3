@@ -1,0 +1,36 @@
+================================================================================
+ metR DOCX DocMigrate — MIGRATION SUMMARY REPORT
+================================================================================
+ Source File           : DocManager_Task_Understanding.docx
+ Converter             : DOCX
+ TOTAL Docx Files      : 1
+ TOTAL IMAGES Files    : 0
+ Started               : 2026-08-06 11:30:58 UTC
+ Completed             : 2026-08-06 11:32:08 UTC
+ Duration              : 1m 9s
+ Overall Status        : SUCCESS WITH WARNINGS
+--------------------------------------------------------------------------------
+
+STAGE RESULTS
+--------------------------------------------------------------------------------
+ Stage             Status              Warnings   Errors   Detail Log
+--------------------------------------------------------------------------------
+ Upload            SUCCESS             0          0        upload.log
+ Pre-flight        SUCCESS             0          0        preflight.log
+ Transformation    SUCCESS             0          0        transformation.log
+ Post-flight       WARNING             0          6        postflight
+ AI Enrichment     SUCCESS             0          6        aienrichment
+--------------------------------------------------------------------------------
+
+OUTPUT SUMMARY
+--------------------------------------------------------------------------------
+ Download file         : DocManager_Task_Understanding.zip
+ ROOT DITA map         : docmanager_task_understanding.ditamap
+ Topics generated      : 7
+ DITA maps generated   : 7
+ Total suggestions     : 12
+ Total schema warnings : 0
+ Total schema errors   : 6
+--------------------------------------------------------------------------------
+The converted files and reports are ready for further review.
+================================================================================

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE concept
+  PUBLIC "-//OASIS//DTD DITA 2.x Concept//EN" "concept.dtd">
+<concept id="id_2_end_to_end_flow" xml:lang="en-us">
+   <title>2. End-to-End Flow</title>
+   <shortdesc>Input files (HTML / DOCX / MD / PDF) are submitted for migration.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>migration</keyword>
+        <keyword>Flow</keyword>
+        <keyword>converter</keyword>
+        <keyword>enrichment</keyword>
+        <keyword>DITA</keyword>
+        <keyword>output</keyword>
+        <indexterm>migration</indexterm>
+        <indexterm>Flow</indexterm>
+        <indexterm>converter</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname></prodname>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <conbody>
+      <ul id="ul_113059">
+         <li>Input files (HTML / DOCX / MD / PDF) are submitted for migration.</li>
+         <li>The migration engine (converter + AI enrichment) transforms them into DITA topics and a root ditamap.</li>
+         <li>Anything the converter/enrichment could not fully resolve is recorded as a suggestion, warning, or error in a log file.</li>
+         <li>The DITA output + logs are pushed to the repository.</li>
+         <li>DocManager reads the repository output for a given migration job.</li>
+         <li>My task: parse the logs, understand what issues were NOT auto-fixed, and surface them in DocManager's Issues section, correctly categorized.</li>
+      </ul>
+   </conbody>
+</concept>

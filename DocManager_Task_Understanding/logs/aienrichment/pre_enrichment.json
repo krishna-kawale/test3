@@ -1,0 +1,218 @@
+{
+  "job_id": "12b0a21c-8210-4375-87fc-fd80a28692a6",
+  "output_dir": "/app/Storage/12b0a21c-8210-4375-87fc-fd80a28692a6/transformed output",
+  "run_at": "2026-08-06T11:32:13.626226+00:00",
+  "files_discovered": {
+    "dita_file_count": 7,
+    "dita_files": [
+      "1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita",
+      "2_end_to_end_flow/2_end_to_end_flow.dita",
+      "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+      "4_my_task_in_docmanager/4_my_task_in_docmanager.dita",
+      "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+      "6_summary/6_summary.dita",
+      "DocManager_Task_Understanding.dita"
+    ],
+    "ditamap_file_count": 7,
+    "ditamap_files": [
+      "1_background_where_docmanager_fits_map.ditamap",
+      "2_end_to_end_flow_map.ditamap",
+      "3_sample_migration_output_summary_map.ditamap",
+      "4_my_task_in_docmanager_map.ditamap",
+      "5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap",
+      "6_summary_map.ditamap",
+      "docmanager_task_understanding.ditamap"
+    ]
+  },
+  "document_context": {
+    "prodname": "",
+    "equipment_name": "",
+    "task_type": "",
+    "document_keywords": [],
+    "extraction_method": "heuristic"
+  },
+  "structural_issues": [
+    {
+      "severity": "WARNING",
+      "category": "missing_shortdesc",
+      "file": "DocManager_Task_Understanding.dita",
+      "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+    },
+    {
+      "severity": "WARNING",
+      "category": "missing_shortdesc",
+      "file": "1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita",
+      "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+    },
+    {
+      "severity": "WARNING",
+      "category": "missing_shortdesc",
+      "file": "6_summary/6_summary.dita",
+      "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+    },
+    {
+      "severity": "WARNING",
+      "category": "section_missing_title",
+      "file": "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+      "message": "<section> #1 has no <title> \u2014 recommended for DITA compliance",
+      "line": 6
+    },
+    {
+      "severity": "WARNING",
+      "category": "table_missing_title",
+      "file": "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+      "message": "<table> #1 has no <title> element \u2014 required for accessibility and DITA compliance",
+      "line": 8
+    },
+    {
+      "severity": "WARNING",
+      "category": "missing_shortdesc",
+      "file": "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+      "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+    },
+    {
+      "severity": "WARNING",
+      "category": "missing_shortdesc",
+      "file": "2_end_to_end_flow/2_end_to_end_flow.dita",
+      "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+    },
+    {
+      "severity": "WARNING",
+      "category": "missing_shortdesc",
+      "file": "4_my_task_in_docmanager/4_my_task_in_docmanager.dita",
+      "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+    },
+    {
+      "severity": "WARNING",
+      "category": "section_missing_title",
+      "file": "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+      "message": "<section> #1 has no <title> \u2014 recommended for DITA compliance",
+      "line": 6
+    },
+    {
+      "severity": "WARNING",
+      "category": "table_missing_title",
+      "file": "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+      "message": "<table> #1 has no <title> element \u2014 required for accessibility and DITA compliance",
+      "line": 8
+    },
+    {
+      "severity": "WARNING",
+      "category": "missing_shortdesc",
+      "file": "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+      "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+    }
+  ],
+  "summary": {
+    "dita_file_count": 7,
+    "missing_count": 0,
+    "broken_xml_count": 0,
+    "empty_count": 0,
+    "ditamap_broken_ref_count": 0,
+    "broken_mapref_count": 0,
+    "orphan_file_count": 0,
+    "duplicate_id_count": 0,
+    "broken_xref_count": 0,
+    "filename_space_count": 0,
+    "severity_counts": {
+      "CRITICAL": 0,
+      "WARNING": 11,
+      "INFO": 0
+    },
+    "category_counts": {
+      "missing_shortdesc": 7,
+      "section_missing_title": 2,
+      "table_missing_title": 2
+    }
+  },
+  "zone1_auto_fixes": {
+    "fixed": [],
+    "errors": [],
+    "summary": {
+      "fixed_count": 0,
+      "error_count": 0
+    }
+  },
+  "backend_dtd_errors": {
+    "source": "backend core _report.txt",
+    "errors_by_file": {},
+    "file_count_with_errors": 0
+  },
+  "validation": {
+    "status": "completed",
+    "total_violations": 6,
+    "files_with_violations": 6,
+    "violations_by_severity": {
+      "error": 6,
+      "warning": 0
+    },
+    "violations_by_gate": {
+      "gate1": 0,
+      "gate2": 6,
+      "gate3": 0,
+      "gate4": 0
+    },
+    "details": [
+      {
+        "file": "1_background_where_docmanager_fits_map.ditamap",
+        "doc_type": "map",
+        "gate": 2,
+        "rule_code": "",
+        "severity": "ERROR",
+        "message": "[QUALITY-009a] The @id value \"1_background_where_docmanager_fits_map\" on <map> is not a valid XML NCName. @id must start with a letter or underscore (_), followed only by letters, digits, underscores (_), hyphens (-), or periods (.). Example of valid ids: \"my-topic\", \"doc_01\", \"section.intro\".",
+        "category": "dtd_violation",
+        "source": "dita_validation_gate2"
+      },
+      {
+        "file": "2_end_to_end_flow_map.ditamap",
+        "doc_type": "map",
+        "gate": 2,
+        "rule_code": "",
+        "severity": "ERROR",
+        "message": "[QUALITY-009a] The @id value \"2_end_to_end_flow_map\" on <map> is not a valid XML NCName. @id must start with a letter or underscore (_), followed only by letters, digits, underscores (_), hyphens (-), or periods (.). Example of valid ids: \"my-topic\", \"doc_01\", \"section.intro\".",
+        "category": "dtd_violation",
+        "source": "dita_validation_gate2"
+      },
+      {
+        "file": "3_sample_migration_output_summary_map.ditamap",
+        "doc_type": "map",
+        "gate": 2,
+        "rule_code": "",
+        "severity": "ERROR",
+        "message": "[QUALITY-009a] The @id value \"3_sample_migration_output_summary_map\" on <map> is not a valid XML NCName. @id must start with a letter or underscore (_), followed only by letters, digits, underscores (_), hyphens (-), or periods (.). Example of valid ids: \"my-topic\", \"doc_01\", \"section.intro\".",
+        "category": "dtd_violation",
+        "source": "dita_validation_gate2"
+      },
+      {
+        "file": "4_my_task_in_docmanager_map.ditamap",
+        "doc_type": "map",
+        "gate": 2,
+        "rule_code": "",
+        "severity": "ERROR",
+        "message": "[QUALITY-009a] The @id value \"4_my_task_in_docmanager_map\" on <map> is not a valid XML NCName. @id must start with a letter or underscore (_), followed only by letters, digits, underscores (_), hyphens (-), or periods (.). Example of valid ids: \"my-topic\", \"doc_01\", \"section.intro\".",
+        "category": "dtd_violation",
+        "source": "dita_validation_gate2"
+      },
+      {
+        "file": "5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap",
+        "doc_type": "map",
+        "gate": 2,
+        "rule_code": "",
+        "severity": "ERROR",
+        "message": "[QUALITY-009a] The @id value \"5_how_log_data_maps_to_docmanager_s_issue_sections_map\" on <map> is not a valid XML NCName. @id must start with a letter or underscore (_), followed only by letters, digits, underscores (_), hyphens (-), or periods (.). Example of valid ids: \"my-topic\", \"doc_01\", \"section.intro\".",
+        "category": "dtd_violation",
+        "source": "dita_validation_gate2"
+      },
+      {
+        "file": "6_summary_map.ditamap",
+        "doc_type": "map",
+        "gate": 2,
+        "rule_code": "",
+        "severity": "ERROR",
+        "message": "[QUALITY-009a] The @id value \"6_summary_map\" on <map> is not a valid XML NCName. @id must start with a letter or underscore (_), followed only by letters, digits, underscores (_), hyphens (-), or periods (.). Example of valid ids: \"my-topic\", \"doc_01\", \"section.intro\".",
+        "category": "dtd_violation",
+        "source": "dita_validation_gate2"
+      }
+    ]
+  }
+}

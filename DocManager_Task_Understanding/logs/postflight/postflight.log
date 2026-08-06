@@ -1,0 +1,88 @@
+================================================================================
+ metR DocMigrate — POST-FLIGHT VALIDATION REPORT
+================================================================================
+ Total Files Validated : 14
+ Violations (pre-XSLT) : 36 errors, 2 warnings
+ Violations (post-XSLT): 6 errors, 0 warnings
+ Started               : 2026-08-06 11:30:59 UTC
+ Completed             : 2026-08-06 11:32:08 UTC
+ Duration              : 1m 9s
+ Overall Status        : SUCCESS
+--------------------------------------------------------------------------------
+
+[2026-08-06T11:30:59.043837+00:00] postflight_started Postflight processing started.
+[2026-08-06T11:30:59.047125+00:00] DitaPostProcessor Post-processing all generated DITA files.
+[2026-08-06T11:30:59.047226+00:00] step_post_process_started Step 6/7: Post-processing DITA files (image paths, cross-references, DTD headers).
+[2026-08-06T11:30:59.052329+00:00] post_process_files_started Post-processing 7 DITA file(s) and 7 DITAMAP file(s).
+[2026-08-06T11:30:59.055825+00:00] DitaPostProcessor Starting EMF->image conversion.
+[2026-08-06T11:30:59.056084+00:00] DitaPostProcessor No EMF files converted (none found or all failed).
+[2026-08-06T11:30:59.060269+00:00] post_process_files_complete Post-processing complete: image paths, cross-references, and DTD headers applied to 7 file(s).
+[2026-08-06T11:30:59.063673+00:00] DitaPostProcessor Post-processing complete.
+[2026-08-06T11:30:59.063803+00:00] step_post_process_complete Post-processing complete.
+[2026-08-06T11:30:59.067155+00:00] PipelineOrchestrator Running concept reclassification pass on topic files.
+[2026-08-06T11:30:59.067290+00:00] PipelineOrchestrator Concept reclassification complete — no files required updating.
+[2026-08-06T11:30:59.067355+00:00] HyperlinkResolver Resolving internal hyperlinks.
+[2026-08-06T11:30:59.067537+00:00] step_hyperlinks_started Step 6.5/7: Resolving internal hyperlinks.
+[2026-08-06T11:30:59.070896+00:00] HyperlinkResolver Resolving internal hyperlinks in 7 DITA file(s).
+[2026-08-06T11:30:59.072991+00:00] HyperlinkResolver Hyperlink resolution complete -- no anchor xrefs required updating.
+[2026-08-06T11:30:59.073023+00:00] HyperlinkResolver Hyperlink resolution complete.
+[2026-08-06T11:30:59.073038+00:00] step_hyperlinks_complete Hyperlink resolution complete.
+[2026-08-06T11:30:59.077587+00:00] PipelineOrchestrator Running DTD compliance validation on all output files.
+[2026-08-06T11:30:59.077701+00:00] step_validation_started Step 7/7: Running DTD compliance validation on all output files.
+
+================================================================================
+ INITIAL VALIDATION SUMMARY
+================================================================================
+  Total files : 14
+  Passed      : 14
+  Failed      : 0
+----------------------------------------
+  Total Dita Files generated         : 7
+  Total Headings counted             : 6
+  Total subheadings under Heading (per heading name):
+    - 1 Background Where Docmanager Fits                : 1 file(s)
+    - 2 End To End Flow                                 : 1 file(s)
+    - 3 Sample Migration Output Summary                 : 1 file(s)
+    - 4 My Task In Docmanager                           : 1 file(s)
+    - 5 How Log Data Maps To Docmanager S Issue Sections: 1 file(s)
+    - 6 Summary                                         : 1 file(s)
+  Total Ditamap Files generated      : 7
+  Root Ditamap                       : 1_background_where_docmanager_fits_map.ditamap
+  Total images counted               : 0
+========================================================================
+[GUI] Validating generated DITA maps and topics.
+
+================================================================================
+POST FLIGHT SUMMARY
+------------------------------------------------------------------------
+  Total Files Validated   : 14
+  Files Fully Valid       : 8
+  Files With Errors       : 6
+  Total Errors            : 6
+  Total Warnings          : 0
+
+========================================================================
+
+[GUI] Generating validation report.
+
+
+SUPPORTING REPORTS (postflight folder)
+--------------------------------------------------------------------------------
+ File                            Contents
+--------------------------------------------------------------------------------
+ schematron.csv                  Full pre-XSLT validation results — every
+                                 violation found before the correction pass, one
+                                 row per issue.
+ xslt.csv                        XSLT correction pass log — every stylesheet
+                                 applied per file, execution time, and pass/fail
+                                 status.
+ post_xslt_schematron.csv        Full validation results after correction —
+                                 every violation still remaining, one row per
+                                 issue.
+--------------------------------------------------------------------------------
+
+[GUI] Preparing content for AI enrichment.
+
+================================================================================
+ [GUI] Success: Post-flight validation completed successfully.
+================================================================================

@@ -1,0 +1,27 @@
+================================================================================
+ metR DOCX DocMigrate — PRE-FLIGHT REPORT
+================================================================================
+ Total DOCX Files      : 1
+ Started               : 2026-08-06 11:30:58 UTC
+ Completed             : 2026-08-06 11:30:58 UTC
+ Duration              : 0s
+ Overall Status        : SUCCESS
+--------------------------------------------------------------------------------
+
+[2026-08-06T11:30:58.925493+00:00] preflight_started Preflight validation started.
+[2026-08-06T11:30:58.929728+00:00] PreflightService Reading uploaded file 'DocManager_Task_Understanding.docx' in 1 MB chunks (max allowed: 2000 MB).
+[2026-08-06T11:30:58.930142+00:00] PreflightService File read complete - 0.01 MB. Saved.
+[2026-08-06T11:30:58.930166+00:00] PreflightService File saved successfully.
+[2026-08-06T11:30:58.930180+00:00] file_saved 'DocManager_Task_Understanding.docx' uploaded and saved (0.01 MB).
+[2026-08-06T11:30:58.938887+00:00] PreflightService Validating document structure for 'DocManager_Task_Understanding.docx'.
+[2026-08-06T11:30:58.938997+00:00] validating_structure Validating document heading structure for 'DocManager_Task_Understanding.docx'.
+[2026-08-06T11:30:58.943678+00:00] check_docx_starts_with_heading Validating document structure.
+[2026-08-06T11:30:58.943981+00:00] check_docx_starts_with_heading Reading 'word/document.xml' for heading validation.
+[2026-08-06T11:30:58.944195+00:00] check_docx_starts_with_heading Parsing 'word/document.xml' XML.
+[2026-08-06T11:30:58.945507+00:00] check_docx_starts_with_heading Scanning 61 paragraph(s) for a valid first heading style.
+[2026-08-06T11:30:58.945575+00:00] check_docx_starts_with_heading First styled paragraph uses 'heading1' — document structure is valid.
+[2026-08-06T11:30:58.948047+00:00] PreflightService class completed successfully.
+[2026-08-06T11:30:58.948076+00:00] preflight_completed File 'DocManager_Task_Understanding.docx' validated successfully and is ready for conversion.
+
+ [GUI] Success: Pre-flight analysis completed successfully.
+================================================================================

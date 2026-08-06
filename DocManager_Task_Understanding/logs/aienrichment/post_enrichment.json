@@ -1,0 +1,665 @@
+{
+  "job_id": "12b0a21c-8210-4375-87fc-fd80a28692a6",
+  "mode": "enrich-only",
+  "output_dir": "/app/Storage/12b0a21c-8210-4375-87fc-fd80a28692a6/transformed output",
+  "processed_at": "2026-08-06T11:32:13.626226+00:00",
+  "counts": {
+    "dita_files_total": 7,
+    "ditamap_files_total": 7,
+    "topics_reclassified": 4,
+    "issues_fixed_by_zone1": 0,
+    "issues_fixed_by_ai": 9,
+    "issues_remaining": 2,
+    "ai_obligations_missed": 0,
+    "new_issues_by_ai": 4,
+    "pending_suggestions": 12,
+    "alt_text_images_filled": 0,
+    "alt_text_images_skipped": 0,
+    "alt_text_images_scanned": 0
+  },
+  "quality_metrics": {
+    "element_validation_success_pct": 71,
+    "attribute_mapping_success_pct": 100,
+    "href_resolution_success_pct": 100,
+    "table_resolution": {
+      "validated": 2,
+      "total": 2,
+      "success_pct": 100
+    }
+  },
+  "token_usage": {
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "total_tokens": 0,
+    "total_cost_usd": 0,
+    "by_model": {}
+  },
+  "element_counts": {
+    "ol": 0,
+    "ul": 2,
+    "table": 2,
+    "image": 0,
+    "crosslink": 0,
+    "hyperlink": 0,
+    "concept": 3,
+    "task": 4,
+    "reference": 0,
+    "topic": 0
+  },
+  "enrichment_summary": [
+    {
+      "file": "1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita",
+      "original_type": "concept",
+      "ai_assigned_type": "concept",
+      "confidence": "low",
+      "reclassified": false,
+      "skipped": false
+    },
+    {
+      "file": "2_end_to_end_flow/2_end_to_end_flow.dita",
+      "original_type": "concept",
+      "ai_assigned_type": "concept",
+      "confidence": "low",
+      "reclassified": false,
+      "skipped": false
+    },
+    {
+      "file": "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+      "original_type": "reference",
+      "ai_assigned_type": "task",
+      "confidence": "low",
+      "reclassified": true,
+      "skipped": false
+    },
+    {
+      "file": "4_my_task_in_docmanager/4_my_task_in_docmanager.dita",
+      "original_type": "concept",
+      "ai_assigned_type": "task",
+      "confidence": "low",
+      "reclassified": true,
+      "skipped": false
+    },
+    {
+      "file": "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+      "original_type": "reference",
+      "ai_assigned_type": "task",
+      "confidence": "low",
+      "reclassified": true,
+      "skipped": false
+    },
+    {
+      "file": "6_summary/6_summary.dita",
+      "original_type": "concept",
+      "ai_assigned_type": "task",
+      "confidence": "low",
+      "reclassified": true,
+      "skipped": false
+    },
+    {
+      "file": "DocManager_Task_Understanding.dita",
+      "original_type": "concept",
+      "ai_assigned_type": "concept",
+      "confidence": "low",
+      "reclassified": false,
+      "skipped": false
+    }
+  ],
+  "alt_text_summary": {
+    "images_filled": 0,
+    "images_skipped": 0,
+    "total_images_scanned": 0
+  },
+  "alt_text_events": {
+    "filled": [],
+    "skipped": []
+  },
+  "structural_issues_remaining": [
+    {
+      "severity": "WARNING",
+      "category": "missing_steps",
+      "file": "6_summary/6_summary.dita",
+      "message": "<taskbody> has no <steps> or <steps-unordered> element"
+    },
+    {
+      "severity": "WARNING",
+      "category": "missing_steps",
+      "file": "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+      "message": "<taskbody> has no <steps> or <steps-unordered> element"
+    },
+    {
+      "severity": "WARNING",
+      "category": "table_missing_title",
+      "file": "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+      "message": "<table> #1 has no <title> element \u2014 required for accessibility and DITA compliance",
+      "line": 25
+    },
+    {
+      "severity": "WARNING",
+      "category": "missing_steps",
+      "file": "4_my_task_in_docmanager/4_my_task_in_docmanager.dita",
+      "message": "<taskbody> has no <steps> or <steps-unordered> element"
+    },
+    {
+      "severity": "WARNING",
+      "category": "missing_steps",
+      "file": "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+      "message": "<taskbody> has no <steps> or <steps-unordered> element"
+    },
+    {
+      "severity": "WARNING",
+      "category": "table_missing_title",
+      "file": "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+      "message": "<table> #1 has no <title> element \u2014 required for accessibility and DITA compliance",
+      "line": 25
+    }
+  ],
+  "enrichment_quality": {
+    "summary": {
+      "dita_file_count": 7,
+      "severity_counts": {
+        "CRITICAL": 0,
+        "WARNING": 0,
+        "INFO": 0
+      },
+      "category_counts": {}
+    },
+    "issues": []
+  },
+  "fix_diff": {
+    "fixed_by_zone1": [],
+    "fixed_by_ai": [
+      {
+        "severity": "WARNING",
+        "category": "missing_shortdesc",
+        "file": "DocManager_Task_Understanding.dita",
+        "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+      },
+      {
+        "severity": "WARNING",
+        "category": "missing_shortdesc",
+        "file": "1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita",
+        "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+      },
+      {
+        "severity": "WARNING",
+        "category": "missing_shortdesc",
+        "file": "6_summary/6_summary.dita",
+        "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+      },
+      {
+        "severity": "WARNING",
+        "category": "section_missing_title",
+        "file": "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+        "message": "<section> #1 has no <title> \u2014 recommended for DITA compliance",
+        "line": 6
+      },
+      {
+        "severity": "WARNING",
+        "category": "missing_shortdesc",
+        "file": "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+        "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+      },
+      {
+        "severity": "WARNING",
+        "category": "missing_shortdesc",
+        "file": "2_end_to_end_flow/2_end_to_end_flow.dita",
+        "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+      },
+      {
+        "severity": "WARNING",
+        "category": "missing_shortdesc",
+        "file": "4_my_task_in_docmanager/4_my_task_in_docmanager.dita",
+        "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+      },
+      {
+        "severity": "WARNING",
+        "category": "section_missing_title",
+        "file": "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+        "message": "<section> #1 has no <title> \u2014 recommended for DITA compliance",
+        "line": 6
+      },
+      {
+        "severity": "WARNING",
+        "category": "missing_shortdesc",
+        "file": "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+        "message": "<shortdesc> element is missing \u2014 required for search previews and navigation"
+      }
+    ],
+    "ai_obligations_missed": [],
+    "new_issues_introduced_by_ai": [
+      {
+        "severity": "WARNING",
+        "category": "missing_steps",
+        "file": "6_summary/6_summary.dita",
+        "message": "<taskbody> has no <steps> or <steps-unordered> element"
+      },
+      {
+        "severity": "WARNING",
+        "category": "missing_steps",
+        "file": "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+        "message": "<taskbody> has no <steps> or <steps-unordered> element"
+      },
+      {
+        "severity": "WARNING",
+        "category": "missing_steps",
+        "file": "4_my_task_in_docmanager/4_my_task_in_docmanager.dita",
+        "message": "<taskbody> has no <steps> or <steps-unordered> element"
+      },
+      {
+        "severity": "WARNING",
+        "category": "missing_steps",
+        "file": "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+        "message": "<taskbody> has no <steps> or <steps-unordered> element"
+      }
+    ],
+    "summary": {
+      "pre_enrichment_issue_count": 11,
+      "post_enrichment_issue_count": 6,
+      "backend_error_file_count": 0,
+      "fixed_by_zone1_count": 0,
+      "fixed_by_ai_count": 9,
+      "remaining_count": 2,
+      "ai_obligations_missed_count": 0,
+      "new_issues_count": 4
+    }
+  },
+  "ai_quality_review": {
+    "layer5": {
+      "overall_quality": "fair",
+      "topic_type_accuracy_pct": 0,
+      "recommendations": [],
+      "dita_best_practice_gaps": [],
+      "autofix": {
+        "fixed": [],
+        "flagged": [],
+        "failed": []
+      }
+    },
+    "layer6": {
+      "validation_passed": true,
+      "overall_accuracy_pct": 100,
+      "per_topic_issues": [
+        {
+          "severity": "WARNING",
+          "file": "1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita",
+          "issue": "<prodname> is present but empty",
+          "reason": "No product name was found in the source DOCX for topic '1. Background: Where DocManager Fits' \u2014 the <prodname> element was generated by the enrichment layer but requires manual entry of the actual product name",
+          "line": 20
+        },
+        {
+          "severity": "WARNING",
+          "file": "2_end_to_end_flow/2_end_to_end_flow.dita",
+          "issue": "<prodname> is present but empty",
+          "reason": "No product name was found in the source DOCX for topic '2. End-to-End Flow' \u2014 the <prodname> element was generated by the enrichment layer but requires manual entry of the actual product name",
+          "line": 20
+        },
+        {
+          "severity": "WARNING",
+          "file": "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+          "issue": "<prodname> is present but empty",
+          "reason": "No product name was found in the source DOCX for topic '3. Sample Migration Output Summary' \u2014 the <prodname> element was generated by the enrichment layer but requires manual entry of the actual product name",
+          "line": 20
+        },
+        {
+          "severity": "WARNING",
+          "file": "4_my_task_in_docmanager/4_my_task_in_docmanager.dita",
+          "issue": "<prodname> is present but empty",
+          "reason": "No product name was found in the source DOCX for topic '4. My Task in DocManager' \u2014 the <prodname> element was generated by the enrichment layer but requires manual entry of the actual product name",
+          "line": 20
+        },
+        {
+          "severity": "WARNING",
+          "file": "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+          "issue": "<prodname> is present but empty",
+          "reason": "No product name was found in the source DOCX for topic '5. How Log Data Maps to DocManager's Issue Sections' \u2014 the <prodname> element was generated by the enrichment layer but requires manual entry of the actual product name",
+          "line": 20
+        },
+        {
+          "severity": "WARNING",
+          "file": "6_summary/6_summary.dita",
+          "issue": "<prodname> is present but empty",
+          "reason": "No product name was found in the source DOCX for topic '6. Summary' \u2014 the <prodname> element was generated by the enrichment layer but requires manual entry of the actual product name",
+          "line": 20
+        },
+        {
+          "severity": "WARNING",
+          "file": "DocManager_Task_Understanding.dita",
+          "issue": "<prodname> is present but empty",
+          "reason": "No product name was found in the source DOCX for topic 'DocManager Task Understanding' \u2014 the <prodname> element was generated by the enrichment layer but requires manual entry of the actual product name",
+          "line": 20
+        }
+      ],
+      "shortdesc_issues": [],
+      "recommendations": [
+        "7 WARNING(s) \u2014 missing id, DOCTYPE, or shortdesc"
+      ],
+      "schema_validation": {
+        "schema_passed": true,
+        "total_files": 7,
+        "valid_files": 7,
+        "invalid_files": 0,
+        "results": [
+          {
+            "file": "1_background_where_docmanager_fits.dita",
+            "valid": true,
+            "issues": []
+          },
+          {
+            "file": "2_end_to_end_flow.dita",
+            "valid": true,
+            "issues": []
+          },
+          {
+            "file": "3_sample_migration_output_summary.dita",
+            "valid": true,
+            "issues": []
+          },
+          {
+            "file": "4_my_task_in_docmanager.dita",
+            "valid": true,
+            "issues": []
+          },
+          {
+            "file": "5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+            "valid": true,
+            "issues": []
+          },
+          {
+            "file": "6_summary.dita",
+            "valid": true,
+            "issues": []
+          },
+          {
+            "file": "DocManager_Task_Understanding.dita",
+            "valid": true,
+            "issues": []
+          }
+        ]
+      }
+    }
+  },
+  "element_counts_per_file": [
+    {
+      "file": "1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita",
+      "ol": 0,
+      "ul": 0,
+      "table": 0,
+      "image": 0,
+      "crosslink": 0,
+      "hyperlink": 0,
+      "concept": 1,
+      "task": 0,
+      "reference": 0,
+      "topic": 0
+    },
+    {
+      "file": "2_end_to_end_flow/2_end_to_end_flow.dita",
+      "ol": 0,
+      "ul": 1,
+      "table": 0,
+      "image": 0,
+      "crosslink": 0,
+      "hyperlink": 0,
+      "concept": 1,
+      "task": 0,
+      "reference": 0,
+      "topic": 0
+    },
+    {
+      "file": "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+      "ol": 0,
+      "ul": 0,
+      "table": 1,
+      "image": 0,
+      "crosslink": 0,
+      "hyperlink": 0,
+      "concept": 0,
+      "task": 1,
+      "reference": 0,
+      "topic": 0
+    },
+    {
+      "file": "4_my_task_in_docmanager/4_my_task_in_docmanager.dita",
+      "ol": 0,
+      "ul": 1,
+      "table": 0,
+      "image": 0,
+      "crosslink": 0,
+      "hyperlink": 0,
+      "concept": 0,
+      "task": 1,
+      "reference": 0,
+      "topic": 0
+    },
+    {
+      "file": "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+      "ol": 0,
+      "ul": 0,
+      "table": 1,
+      "image": 0,
+      "crosslink": 0,
+      "hyperlink": 0,
+      "concept": 0,
+      "task": 1,
+      "reference": 0,
+      "topic": 0
+    },
+    {
+      "file": "6_summary/6_summary.dita",
+      "ol": 0,
+      "ul": 0,
+      "table": 0,
+      "image": 0,
+      "crosslink": 0,
+      "hyperlink": 0,
+      "concept": 0,
+      "task": 1,
+      "reference": 0,
+      "topic": 0
+    },
+    {
+      "file": "DocManager_Task_Understanding.dita",
+      "ol": 0,
+      "ul": 0,
+      "table": 0,
+      "image": 0,
+      "crosslink": 0,
+      "hyperlink": 0,
+      "concept": 1,
+      "task": 0,
+      "reference": 0,
+      "topic": 0
+    }
+  ],
+  "pre_clean": {
+    "status": "completed",
+    "summary": {
+      "files_processed": 7,
+      "files_modified": 0,
+      "files_unchanged": 7,
+      "files_failed": 0,
+      "total_fixes_by_type": {}
+    },
+    "per_file": [
+      {
+        "file": "1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita",
+        "doc_type": "concept",
+        "xsl_applied": "concept.xsl",
+        "modified": false,
+        "fixes_applied": {},
+        "error": null
+      },
+      {
+        "file": "2_end_to_end_flow/2_end_to_end_flow.dita",
+        "doc_type": "concept",
+        "xsl_applied": "concept.xsl",
+        "modified": false,
+        "fixes_applied": {},
+        "error": null
+      },
+      {
+        "file": "3_sample_migration_output_summary/3_sample_migration_output_summary.dita",
+        "doc_type": "reference",
+        "xsl_applied": "reference.xsl",
+        "modified": false,
+        "fixes_applied": {},
+        "error": null
+      },
+      {
+        "file": "4_my_task_in_docmanager/4_my_task_in_docmanager.dita",
+        "doc_type": "concept",
+        "xsl_applied": "concept.xsl",
+        "modified": false,
+        "fixes_applied": {},
+        "error": null
+      },
+      {
+        "file": "5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita",
+        "doc_type": "reference",
+        "xsl_applied": "reference.xsl",
+        "modified": false,
+        "fixes_applied": {},
+        "error": null
+      },
+      {
+        "file": "6_summary/6_summary.dita",
+        "doc_type": "concept",
+        "xsl_applied": "concept.xsl",
+        "modified": false,
+        "fixes_applied": {},
+        "error": null
+      },
+      {
+        "file": "DocManager_Task_Understanding.dita",
+        "doc_type": "concept",
+        "xsl_applied": "concept.xsl",
+        "modified": false,
+        "fixes_applied": {},
+        "error": null
+      }
+    ]
+  },
+  "validation": {
+    "fix_passes": [
+      {
+        "pass": 1,
+        "files_fixed": 0,
+        "total_fixed": 0,
+        "file_results": [
+          {
+            "file": "1_background_where_docmanager_fits_map.ditamap",
+            "violations_in": 1,
+            "fixes_applied": 0,
+            "fix_types": [],
+            "warnings": [],
+            "inline_warnings": []
+          },
+          {
+            "file": "2_end_to_end_flow_map.ditamap",
+            "violations_in": 1,
+            "fixes_applied": 0,
+            "fix_types": [],
+            "warnings": [],
+            "inline_warnings": []
+          },
+          {
+            "file": "3_sample_migration_output_summary_map.ditamap",
+            "violations_in": 1,
+            "fixes_applied": 0,
+            "fix_types": [],
+            "warnings": [],
+            "inline_warnings": []
+          },
+          {
+            "file": "4_my_task_in_docmanager_map.ditamap",
+            "violations_in": 1,
+            "fixes_applied": 0,
+            "fix_types": [],
+            "warnings": [],
+            "inline_warnings": []
+          },
+          {
+            "file": "5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap",
+            "violations_in": 1,
+            "fixes_applied": 0,
+            "fix_types": [],
+            "warnings": [],
+            "inline_warnings": []
+          },
+          {
+            "file": "6_summary_map.ditamap",
+            "violations_in": 1,
+            "fixes_applied": 0,
+            "fix_types": [],
+            "warnings": [],
+            "inline_warnings": []
+          }
+        ]
+      }
+    ],
+    "final_violations": 6,
+    "final_files_with_violations": 6,
+    "final_details": [
+      {
+        "file": "1_background_where_docmanager_fits_map.ditamap",
+        "doc_type": "map",
+        "gate": 2,
+        "rule_code": "",
+        "severity": "ERROR",
+        "message": "[QUALITY-009a] The @id value \"1_background_where_docmanager_fits_map\" on <map> is not a valid XML NCName. @id must start with a letter or underscore (_), followed only by letters, digits, underscores (_), hyphens (-), or periods (.). Example of valid ids: \"my-topic\", \"doc_01\", \"section.intro\".",
+        "category": "dtd_violation",
+        "source": "dita_validation_gate2"
+      },
+      {
+        "file": "2_end_to_end_flow_map.ditamap",
+        "doc_type": "map",
+        "gate": 2,
+        "rule_code": "",
+        "severity": "ERROR",
+        "message": "[QUALITY-009a] The @id value \"2_end_to_end_flow_map\" on <map> is not a valid XML NCName. @id must start with a letter or underscore (_), followed only by letters, digits, underscores (_), hyphens (-), or periods (.). Example of valid ids: \"my-topic\", \"doc_01\", \"section.intro\".",
+        "category": "dtd_violation",
+        "source": "dita_validation_gate2"
+      },
+      {
+        "file": "3_sample_migration_output_summary_map.ditamap",
+        "doc_type": "map",
+        "gate": 2,
+        "rule_code": "",
+        "severity": "ERROR",
+        "message": "[QUALITY-009a] The @id value \"3_sample_migration_output_summary_map\" on <map> is not a valid XML NCName. @id must start with a letter or underscore (_), followed only by letters, digits, underscores (_), hyphens (-), or periods (.). Example of valid ids: \"my-topic\", \"doc_01\", \"section.intro\".",
+        "category": "dtd_violation",
+        "source": "dita_validation_gate2"
+      },
+      {
+        "file": "4_my_task_in_docmanager_map.ditamap",
+        "doc_type": "map",
+        "gate": 2,
+        "rule_code": "",
+        "severity": "ERROR",
+        "message": "[QUALITY-009a] The @id value \"4_my_task_in_docmanager_map\" on <map> is not a valid XML NCName. @id must start with a letter or underscore (_), followed only by letters, digits, underscores (_), hyphens (-), or periods (.). Example of valid ids: \"my-topic\", \"doc_01\", \"section.intro\".",
+        "category": "dtd_violation",
+        "source": "dita_validation_gate2"
+      },
+      {
+        "file": "5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap",
+        "doc_type": "map",
+        "gate": 2,
+        "rule_code": "",
+        "severity": "ERROR",
+        "message": "[QUALITY-009a] The @id value \"5_how_log_data_maps_to_docmanager_s_issue_sections_map\" on <map> is not a valid XML NCName. @id must start with a letter or underscore (_), followed only by letters, digits, underscores (_), hyphens (-), or periods (.). Example of valid ids: \"my-topic\", \"doc_01\", \"section.intro\".",
+        "category": "dtd_violation",
+        "source": "dita_validation_gate2"
+      },
+      {
+        "file": "6_summary_map.ditamap",
+        "doc_type": "map",
+        "gate": 2,
+        "rule_code": "",
+        "severity": "ERROR",
+        "message": "[QUALITY-009a] The @id value \"6_summary_map\" on <map> is not a valid XML NCName. @id must start with a letter or underscore (_), followed only by letters, digits, underscores (_), hyphens (-), or periods (.). Example of valid ids: \"my-topic\", \"doc_01\", \"section.intro\".",
+        "category": "dtd_violation",
+        "source": "dita_validation_gate2"
+      }
+    ]
+  }
+}

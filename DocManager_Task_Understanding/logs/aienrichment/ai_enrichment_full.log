@@ -1,0 +1,241 @@
+2026-08-06 11:32:08,811 [INFO] pipeline.enrich_runner: [EnrichPipeline] Raw backup created at: .tmp_backup_transformed output
+2026-08-06 11:32:08,812 [INFO] pipeline.enrich_runner: [EnrichPipeline] Discovered 7 .dita files, 7 .ditamap files
+2026-08-06 11:32:08,813 [INFO] pipeline.enrich_runner: [EnrichPipeline] Parsed 7 DITA files
+2026-08-06 11:32:08,813 [INFO] pipeline.enrich_runner: [EnrichPipeline] ══ BEFORE ENRICHMENT ══════════════════════════════
+2026-08-06 11:32:08,813 [INFO] pipeline.enrich_runner: [EnrichPipeline] Total DITA files: 7
+2026-08-06 11:32:08,813 [INFO] pipeline.enrich_runner: [EnrichPipeline] [BEFORE] 1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita type=concept    shortdesc=NO  prolog=NO 
+2026-08-06 11:32:08,813 [INFO] pipeline.enrich_runner: [EnrichPipeline] [BEFORE] 2_end_to_end_flow/2_end_to_end_flow.dita           type=concept    shortdesc=NO  prolog=NO 
+2026-08-06 11:32:08,813 [INFO] pipeline.enrich_runner: [EnrichPipeline] [BEFORE] 3_sample_migration_output_summary/3_sample_migration_output_summary.dita type=reference  shortdesc=NO  prolog=NO 
+2026-08-06 11:32:08,813 [INFO] pipeline.enrich_runner: [EnrichPipeline] [BEFORE] 4_my_task_in_docmanager/4_my_task_in_docmanager.dita type=concept    shortdesc=NO  prolog=NO 
+2026-08-06 11:32:08,813 [INFO] pipeline.enrich_runner: [EnrichPipeline] [BEFORE] 5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita type=reference  shortdesc=NO  prolog=NO 
+2026-08-06 11:32:08,813 [INFO] pipeline.enrich_runner: [EnrichPipeline] [BEFORE] 6_summary/6_summary.dita                           type=concept    shortdesc=NO  prolog=NO 
+2026-08-06 11:32:08,813 [INFO] pipeline.enrich_runner: [EnrichPipeline] [BEFORE] DocManager_Task_Understanding.dita                 type=concept    shortdesc=NO  prolog=NO 
+2026-08-06 11:32:08,813 [INFO] pipeline.enrich_runner: [EnrichPipeline] ── Structure & Schema Validation (DITA-only) ──
+2026-08-06 11:32:08,813 [INFO] utils.structure_validator: [StructureValidator] Checking .ditamap topicref and mapref references
+2026-08-06 11:32:08,816 [INFO] utils.structure_validator: [StructureValidator] Checking for duplicate id attributes
+2026-08-06 11:32:08,818 [INFO] utils.structure_validator: [StructureValidator] Checking <xref> href targets
+2026-08-06 11:32:08,819 [INFO] utils.structure_validator: [StructureValidator] Checking for spaces in filenames and folder names
+2026-08-06 11:32:08,820 [INFO] utils.structure_validator: [StructureValidator] Running per-file DITA schema validation
+2026-08-06 11:32:08,820 [WARNING] utils.structure_validator: [StructureValidator] WARNING [missing_shortdesc]: 'DocManager_Task_Understanding.dita' — <shortdesc> element is missing — required for search previews and navigation
+2026-08-06 11:32:08,821 [WARNING] utils.structure_validator: [StructureValidator] WARNING [missing_shortdesc]: '1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita' — <shortdesc> element is missing — required for search previews and navigation
+2026-08-06 11:32:08,821 [WARNING] utils.structure_validator: [StructureValidator] WARNING [missing_shortdesc]: '6_summary/6_summary.dita' — <shortdesc> element is missing — required for search previews and navigation
+2026-08-06 11:32:08,822 [WARNING] utils.structure_validator: [StructureValidator] WARNING [section_missing_title]: '5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita' — <section> #1 has no <title> — recommended for DITA compliance
+2026-08-06 11:32:08,822 [WARNING] utils.structure_validator: [StructureValidator] WARNING [table_missing_title]: '5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita' — <table> #1 has no <title> element — required for accessibility and DITA compliance
+2026-08-06 11:32:08,822 [WARNING] utils.structure_validator: [StructureValidator] WARNING [missing_shortdesc]: '5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita' — <shortdesc> element is missing — required for search previews and navigation
+2026-08-06 11:32:08,822 [WARNING] utils.structure_validator: [StructureValidator] WARNING [missing_shortdesc]: '2_end_to_end_flow/2_end_to_end_flow.dita' — <shortdesc> element is missing — required for search previews and navigation
+2026-08-06 11:32:08,823 [WARNING] utils.structure_validator: [StructureValidator] WARNING [missing_shortdesc]: '4_my_task_in_docmanager/4_my_task_in_docmanager.dita' — <shortdesc> element is missing — required for search previews and navigation
+2026-08-06 11:32:08,823 [WARNING] utils.structure_validator: [StructureValidator] WARNING [section_missing_title]: '3_sample_migration_output_summary/3_sample_migration_output_summary.dita' — <section> #1 has no <title> — recommended for DITA compliance
+2026-08-06 11:32:08,823 [WARNING] utils.structure_validator: [StructureValidator] WARNING [table_missing_title]: '3_sample_migration_output_summary/3_sample_migration_output_summary.dita' — <table> #1 has no <title> element — required for accessibility and DITA compliance
+2026-08-06 11:32:08,824 [WARNING] utils.structure_validator: [StructureValidator] WARNING [missing_shortdesc]: '3_sample_migration_output_summary/3_sample_migration_output_summary.dita' — <shortdesc> element is missing — required for search previews and navigation
+2026-08-06 11:32:08,824 [INFO] utils.structure_validator: [StructureValidator] Complete — CRITICAL=0, WARNING=11 | dita_files=7, broken_xml=0, empty=0, broken_dita_refs=0, broken_maprefs=0, orphans=0, duplicate_ids=0, broken_xrefs=0, filename_spaces=0
+2026-08-06 11:32:08,824 [INFO] pipeline.enrich_runner: [EnrichPipeline] Validation done — CRITICAL=0, WARNING=11 | broken_xml=0, empty=0, broken_refs=0, orphans=0
+2026-08-06 11:32:08,824 [INFO] pipeline.enrich_runner: [EnrichPipeline] ── Safe Fixer: Zone 1 auto-fixes ──
+2026-08-06 11:32:08,825 [INFO] utils.dita_safe_fixer: [SafeFixer] Complete — 0 fix(es) applied, 0 write failure(s)
+2026-08-06 11:32:08,825 [INFO] pipeline.enrich_runner: [EnrichPipeline] Safe fixes applied=0, write_failures=0
+2026-08-06 11:32:09,126 [WARNING] pipeline.enrich_runner: [EnrichPipeline] ANTHROPIC_API_KEY is invalid or expired — heuristic fallbacks will be used.
+2026-08-06 11:32:09,131 [INFO] pipeline.enrich_runner: [EnrichPipeline] ── Extracting document context from DITA files ──
+2026-08-06 11:32:09,133 [INFO] utils.document_context_extractor: [DocContext] extract_context_from_dita — 7 files found, stem='5_how_log_data_maps_to_docmanager_s_issue_sections_map'
+2026-08-06 11:32:09,133 [INFO] utils.document_context_extractor: [DocContext] Extracting document-level context from: 5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap
+2026-08-06 11:32:09,133 [INFO] utils.document_context_extractor: [DocContext] Aggregated content from 7 files
+2026-08-06 11:32:09,419 [WARNING] utils.document_context_extractor: [DocContext] AI extraction failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}
+2026-08-06 11:32:09,419 [INFO] utils.document_context_extractor: [DocContext] AI confidence low (0.00), using heuristic for task_type only
+2026-08-06 11:32:09,419 [INFO] utils.document_context_extractor: [DocContext] Heuristic task_type: ''
+2026-08-06 11:32:09,419 [INFO] utils.document_context_extractor: [DocContext] Final context: {'prodname': '5_how_log_data_maps_to_docmanager_s_issue_sections_map', 'prodname_confirmed': False, 'equipment_name': '', 'task_type': '', 'document_keywords': [], 'extraction_method': 'heuristic', 'confidence': 0.0}
+2026-08-06 11:32:09,420 [INFO] pipeline.enrich_runner: [EnrichPipeline] prodname '5_how_log_data_maps_to_docmanager_s_issue_sections_map' is AI-inferred — clearing so DITA gets empty <prodname>
+2026-08-06 11:32:09,420 [INFO] pipeline.enrich_runner: [EnrichPipeline] Context — prodname='', equipment='', task_type='', method=heuristic, confidence=0.00
+2026-08-06 11:32:09,420 [INFO] utils.core_log_parser: [CoreLogParser] Parsed postflight.log — 7 DITA files, root=1_background_where_docmanager_fits_map.ditamap
+2026-08-06 11:32:09,420 [INFO] pipeline.enrich_runner: [EnrichPipeline] ── Backend Report (postflight.log) ──────────────
+2026-08-06 11:32:09,420 [INFO] pipeline.enrich_runner: [BackendReport] [Core Engine] dita_files=7, ditamap_files=7, root_map=1_background_where_docmanager_fits_map.ditamap, images=0
+2026-08-06 11:32:09,420 [INFO] pipeline.enrich_runner: [BackendReport] DTD validation: all files passed
+2026-08-06 11:32:09,420 [INFO] pipeline.enrich_runner: [EnrichPipeline] ────────────────────────────────────────────────────
+2026-08-06 11:32:09,421 [INFO] utils.structural_fixer: [StructuralFix] Loaded task → task.xsl (with 5 pre-process step(s))
+2026-08-06 11:32:09,421 [INFO] utils.structural_fixer: [StructuralFix] Loaded concept → concept.xsl (with 5 pre-process step(s))
+2026-08-06 11:32:09,421 [INFO] utils.structural_fixer: [StructuralFix] Loaded reference → reference.xsl (with 5 pre-process step(s))
+2026-08-06 11:32:09,421 [INFO] utils.structural_fixer: [StructuralFix] Loaded map → map.xsl (with 5 pre-process step(s))
+2026-08-06 11:32:09,421 [INFO] utils.structural_fixer: [StructuralFix] Loaded bookmap → bookmap.xsl (with 5 pre-process step(s))
+2026-08-06 11:32:09,421 [INFO] utils.structural_fixer: [StructuralFix] Loaded glossentry → glossentry.xsl (with 5 pre-process step(s))
+2026-08-06 11:32:09,422 [INFO] utils.structural_fixer: [StructuralFix] Loaded topic → topic.xsl (with 5 pre-process step(s))
+2026-08-06 11:32:09,520 [INFO] utils.structural_fixer: [StructuralFix] Done — processed=7, modified=0, unchanged=7, failed=0
+2026-08-06 11:32:09,520 [INFO] pipeline.enrich_runner: [EnrichPipeline] ── Layers 1+2+3+4: Classify + Shortdesc + Keywords + Alt Text ──
+2026-08-06 11:32:09,527 [INFO] layers.layer1234_enrichment: L1234 › '1. Background: Where DocManager Fits' 1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita
+2026-08-06 11:32:09,529 [INFO] layers.layer1234_enrichment: L1234 › '2. End-to-End Flow' 2_end_to_end_flow/2_end_to_end_flow.dita
+2026-08-06 11:32:09,531 [INFO] layers.layer1234_enrichment: L1234 › '3. Sample Migration Output Summary' 3_sample_migration_output_summary/3_sample_migration_output_summary.dita
+2026-08-06 11:32:09,533 [INFO] layers.layer1234_enrichment: L1234 › '4. My Task in DocManager' 4_my_task_in_docmanager/4_my_task_in_docmanager.dita
+2026-08-06 11:32:09,535 [INFO] layers.layer1234_enrichment: L1234 › '5. How Log Data Maps to DocManager's Issue Sections' 5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita
+2026-08-06 11:32:09,537 [INFO] layers.layer1234_enrichment: L1234 › '6. Summary' 6_summary/6_summary.dita
+2026-08-06 11:32:09,538 [INFO] layers.layer1234_enrichment: L1234 › 'DocManager Task Understanding' DocManager_Task_Understanding.dita
+2026-08-06 11:32:09,792 [ERROR] layers.layer1234_enrichment: L1234 ✗ error: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}
+2026-08-06 11:32:09,792 [WARNING] layers.layer1234_enrichment: L1234 ⊘ fallback '4. My Task in DocManager'
+2026-08-06 11:32:09,794 [INFO] layers.layer1_topic_classifier: L1 ✓ concept→task 4_my_task_in_docmanager.dita
+2026-08-06 11:32:09,794 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:09,795 [INFO] layers.layer2_shortdesc_generator: L2 ✓ shortdesc 4_my_task_in_docmanager.dita
+2026-08-06 11:32:09,796 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:09,796 [INFO] layers.layer3_keywords_indexterms: L3 ✓ prolog 4_my_task_in_docmanager.dita
+2026-08-06 11:32:09,797 [INFO] pipeline.enrich_runner: [EnrichPipeline] Enriched '4. My Task in DocManager' → type=task, confidence=low
+2026-08-06 11:32:09,802 [ERROR] layers.layer1234_enrichment: L1234 ✗ error: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}
+2026-08-06 11:32:09,802 [WARNING] layers.layer1234_enrichment: L1234 ⊘ fallback '2. End-to-End Flow'
+2026-08-06 11:32:09,803 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:09,803 [INFO] layers.layer2_shortdesc_generator: L2 ✓ shortdesc 2_end_to_end_flow.dita
+2026-08-06 11:32:09,804 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:09,805 [INFO] layers.layer3_keywords_indexterms: L3 ✓ prolog 2_end_to_end_flow.dita
+2026-08-06 11:32:09,806 [INFO] pipeline.enrich_runner: [EnrichPipeline] Enriched '2. End-to-End Flow' → type=concept, confidence=low
+2026-08-06 11:32:09,806 [ERROR] layers.layer1234_enrichment: L1234 ✗ error: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}
+2026-08-06 11:32:09,806 [WARNING] layers.layer1234_enrichment: L1234 ⊘ fallback '3. Sample Migration Output Summary'
+2026-08-06 11:32:09,807 [INFO] layers.layer1_topic_classifier: L1 ✓ reference→task 3_sample_migration_output_summary.dita
+2026-08-06 11:32:09,808 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:09,808 [INFO] layers.layer2_shortdesc_generator: L2 ✓ shortdesc 3_sample_migration_output_summary.dita
+2026-08-06 11:32:09,809 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:09,809 [INFO] layers.layer3_keywords_indexterms: L3 ✓ prolog 3_sample_migration_output_summary.dita
+2026-08-06 11:32:09,810 [INFO] pipeline.enrich_runner: [EnrichPipeline] Enriched '3. Sample Migration Output Summary' → type=task, confidence=low
+2026-08-06 11:32:09,832 [ERROR] layers.layer1234_enrichment: L1234 ✗ error: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}
+2026-08-06 11:32:09,832 [WARNING] layers.layer1234_enrichment: L1234 ⊘ fallback '1. Background: Where DocManager Fits'
+2026-08-06 11:32:09,833 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:09,833 [INFO] layers.layer2_shortdesc_generator: L2 ✓ shortdesc 1_background_where_docmanager_fits.dita
+2026-08-06 11:32:09,834 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:09,834 [INFO] layers.layer3_keywords_indexterms: L3 ✓ prolog 1_background_where_docmanager_fits.dita
+2026-08-06 11:32:09,835 [INFO] pipeline.enrich_runner: [EnrichPipeline] Enriched '1. Background: Where DocManager Fits' → type=concept, confidence=low
+2026-08-06 11:32:09,973 [ERROR] layers.layer1234_enrichment: L1234 ✗ error: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}
+2026-08-06 11:32:09,974 [WARNING] layers.layer1234_enrichment: L1234 ⊘ fallback '5. How Log Data Maps to DocManager's Issue Sections'
+2026-08-06 11:32:09,975 [INFO] layers.layer1_topic_classifier: L1 ✓ reference→task 5_how_log_data_maps_to_docmanager_s_issue_sections.dita
+2026-08-06 11:32:09,976 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:09,976 [INFO] layers.layer2_shortdesc_generator: L2 ✓ shortdesc 5_how_log_data_maps_to_docmanager_s_issue_sections.dita
+2026-08-06 11:32:09,977 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:09,978 [INFO] layers.layer3_keywords_indexterms: L3 ✓ prolog 5_how_log_data_maps_to_docmanager_s_issue_sections.dita
+2026-08-06 11:32:09,979 [INFO] pipeline.enrich_runner: [EnrichPipeline] Enriched '5. How Log Data Maps to DocManager's Issue Sections' → type=task, confidence=low
+2026-08-06 11:32:10,054 [ERROR] layers.layer1234_enrichment: L1234 ✗ error: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}
+2026-08-06 11:32:10,054 [WARNING] layers.layer1234_enrichment: L1234 ⊘ fallback 'DocManager Task Understanding'
+2026-08-06 11:32:10,055 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:10,056 [INFO] layers.layer2_shortdesc_generator: L2 ✓ shortdesc DocManager_Task_Understanding.dita
+2026-08-06 11:32:10,056 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:10,057 [INFO] layers.layer3_keywords_indexterms: L3 ✓ prolog DocManager_Task_Understanding.dita
+2026-08-06 11:32:10,058 [INFO] pipeline.enrich_runner: [EnrichPipeline] Enriched 'DocManager Task Understanding' → type=concept, confidence=low
+2026-08-06 11:32:10,077 [ERROR] layers.layer1234_enrichment: L1234 ✗ error: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}
+2026-08-06 11:32:10,077 [WARNING] layers.layer1234_enrichment: L1234 ⊘ fallback '6. Summary'
+2026-08-06 11:32:10,078 [INFO] layers.layer1_topic_classifier: L1 ✓ concept→task 6_summary.dita
+2026-08-06 11:32:10,078 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:10,079 [INFO] layers.layer2_shortdesc_generator: L2 ✓ shortdesc 6_summary.dita
+2026-08-06 11:32:10,080 [INFO] utils.body_preserver: [BodyPreserver] Successfully merged: DOCTYPE preserved, body preserved, AI enrichment applied
+2026-08-06 11:32:10,080 [INFO] layers.layer3_keywords_indexterms: L3 ✓ prolog 6_summary.dita
+2026-08-06 11:32:10,081 [INFO] pipeline.enrich_runner: [EnrichPipeline] Enriched '6. Summary' → type=task, confidence=low
+2026-08-06 11:32:10,086 [INFO] pipeline.enrich_runner: [EnrichPipeline] Layers 1+2+3+4 complete — 7 topics processed
+2026-08-06 11:32:10,090 [INFO] pipeline.enrich_runner: [EnrichPipeline] Reclassification summary — 4 of 7 topics had type changed by AI
+2026-08-06 11:32:10,090 [INFO] pipeline.enrich_runner: [EnrichPipeline] [RECLASSIFIED] 3_sample_migration_output_summary/3_sample_migration_output_summary.dita reference → task (confidence=low)
+2026-08-06 11:32:10,090 [INFO] pipeline.enrich_runner: [EnrichPipeline] [RECLASSIFIED] 4_my_task_in_docmanager/4_my_task_in_docmanager.dita         concept → task (confidence=low)
+2026-08-06 11:32:10,090 [INFO] pipeline.enrich_runner: [EnrichPipeline] [RECLASSIFIED] 5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita reference → task (confidence=low)
+2026-08-06 11:32:10,090 [INFO] pipeline.enrich_runner: [EnrichPipeline] [RECLASSIFIED] 6_summary/6_summary.dita                                     concept → task (confidence=low)
+2026-08-06 11:32:10,090 [INFO] pipeline.enrich_runner: [EnrichPipeline] ══ AFTER ENRICHMENT ═══════════════════════════════
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline] [AFTER]  1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita type=concept    shortdesc='Our overall workflow starts with a document migration process. Source …'
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline]          keywords=['DocManager', 'files', 'Background', 'Where', 'Fits', 'migration'] | indexterms=['DocManager', 'files', 'Background']
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline] [AFTER]  2_end_to_end_flow/2_end_to_end_flow.dita           type=concept    shortdesc='Input files (HTML / DOCX / MD / PDF) are submitted for migration.'
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline]          keywords=['migration', 'Flow', 'converter', 'enrichment', 'DITA', 'output'] | indexterms=['migration', 'Flow', 'converter']
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline] [AFTER]  3_sample_migration_output_summary/3_sample_migration_output_summary.dita type=task       shortdesc='Each migration job produces a summary block similar to the one below. …'
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline]          keywords=['Sample', 'Total', 'Migration', 'Output', 'Summary', 'DITA'] | indexterms=['Sample', 'Total', 'Migration']
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline] [AFTER]  4_my_task_in_docmanager/4_my_task_in_docmanager.dita type=task       shortdesc='My responsibility begins after the migration output has landed in the …'
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline]          keywords=['DocManager', 'Task', 'migration', 'output', 'repository', 'unresolved'] | indexterms=['DocManager', 'Task', 'migration']
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline] [AFTER]  5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita type=task       shortdesc='The numbers in the output summary don't just get displayed as-is — eac…'
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline]          keywords=['DocManager', 'Issues', 'Total', 'schema', 'Data', 'Maps'] | indexterms=['DocManager', 'Issues', 'Total']
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline] [AFTER]  6_summary/6_summary.dita                           type=task       shortdesc='In short: migration converts source documents into DITA and logs whate…'
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline]          keywords=['Summary', 'migration', 'DocManager', 'still', 'Issues', 'Schema'] | indexterms=['Summary', 'migration', 'DocManager']
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline] [AFTER]  DocManager_Task_Understanding.dita                 type=concept    shortdesc='DocManager — Log Analysis & Issue Categorization'
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline]          keywords=['DocManager', 'Understanding', 'Task', 'Analysis', 'Issue', 'Categorization'] | indexterms=['DocManager', 'Understanding', 'Task']
+2026-08-06 11:32:10,091 [INFO] pipeline.enrich_runner: [EnrichPipeline] Alt text — filled=0, skipped=0
+2026-08-06 11:32:10,092 [INFO] pipeline.enrich_runner: [EnrichPipeline] ── Layer 5: Quality Review ──
+2026-08-06 11:32:10,093 [INFO] layers.layer5_quality_autofix: L4 › 1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita
+2026-08-06 11:32:10,093 [INFO] layers.layer5_quality_autofix: L4 › 2_end_to_end_flow/2_end_to_end_flow.dita
+2026-08-06 11:32:10,093 [INFO] layers.layer5_quality_autofix: L4 › 3_sample_migration_output_summary/3_sample_migration_output_summary.dita
+2026-08-06 11:32:10,093 [INFO] layers.layer5_quality_autofix: L4 › 4_my_task_in_docmanager/4_my_task_in_docmanager.dita
+2026-08-06 11:32:10,094 [INFO] layers.layer5_quality_autofix: L4 › 5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita
+2026-08-06 11:32:10,094 [INFO] layers.layer5_quality_autofix: L4 › 6_summary/6_summary.dita
+2026-08-06 11:32:10,094 [INFO] layers.layer5_quality_autofix: L4 › DocManager_Task_Understanding.dita
+2026-08-06 11:32:10,094 [INFO] layers.layer5_quality_autofix: L4 › review 7/7 topics (0 skipped)
+2026-08-06 11:32:10,375 [WARNING] layers.layer5_quality_autofix: L4 ✗ review: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}
+2026-08-06 11:32:10,375 [INFO] pipeline.enrich_runner: [EnrichPipeline] Layer 5 review — quality=fair, accuracy=0%
+2026-08-06 11:32:10,375 [INFO] pipeline.enrich_runner: [EnrichPipeline] ── Layer 5: Autofix ──
+2026-08-06 11:32:10,375 [INFO] layers.layer5_quality_autofix: L4 › autofix: 0 broken
+2026-08-06 11:32:10,376 [INFO] pipeline.enrich_runner: [EnrichPipeline] Layer 5 autofix — fixed=0, flagged=0, failed=0
+2026-08-06 11:32:10,376 [INFO] pipeline.enrich_runner: [EnrichPipeline] ── Layer 6: Final Validation ──
+2026-08-06 11:32:10,376 [INFO] layers.layer6_final_validation: L5 ── structural validation start
+2026-08-06 11:32:10,377 [INFO] layers.layer6_final_validation: L5 ⚠ 1_background_where_docmanager_fits/1_background_where_docmanager_fits.dita — 1 issue(s)
+2026-08-06 11:32:10,378 [INFO] layers.layer6_final_validation: L5 ⚠ 2_end_to_end_flow/2_end_to_end_flow.dita — 1 issue(s)
+2026-08-06 11:32:10,378 [INFO] layers.layer6_final_validation: L5 ⚠ 3_sample_migration_output_summary/3_sample_migration_output_summary.dita — 1 issue(s)
+2026-08-06 11:32:10,379 [INFO] layers.layer6_final_validation: L5 ⚠ 4_my_task_in_docmanager/4_my_task_in_docmanager.dita — 1 issue(s)
+2026-08-06 11:32:10,380 [INFO] layers.layer6_final_validation: L5 ⚠ 5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita — 1 issue(s)
+2026-08-06 11:32:10,380 [INFO] layers.layer6_final_validation: L5 ⚠ 6_summary/6_summary.dita — 1 issue(s)
+2026-08-06 11:32:10,381 [INFO] layers.layer6_final_validation: L5 ⚠ DocManager_Task_Understanding.dita — 1 issue(s)
+2026-08-06 11:32:10,381 [INFO] layers.layer6_final_validation: L5 ✓ done pass=True acc=100% crit=0 err=0 warn=7
+2026-08-06 11:32:10,381 [INFO] layers.layer6_final_validation: L5 DTD schema start
+2026-08-06 11:32:10,382 [INFO] utils.dita_schema_validator: [SchemaValidator] VALID    1_background_where_docmanager_fits.dita
+2026-08-06 11:32:10,382 [INFO] utils.dita_schema_validator: [SchemaValidator] VALID    2_end_to_end_flow.dita
+2026-08-06 11:32:10,382 [INFO] utils.dita_schema_validator: [SchemaValidator] VALID    3_sample_migration_output_summary.dita
+2026-08-06 11:32:10,383 [INFO] utils.dita_schema_validator: [SchemaValidator] VALID    4_my_task_in_docmanager.dita
+2026-08-06 11:32:10,383 [INFO] utils.dita_schema_validator: [SchemaValidator] VALID    5_how_log_data_maps_to_docmanager_s_issue_sections.dita
+2026-08-06 11:32:10,383 [INFO] utils.dita_schema_validator: [SchemaValidator] VALID    6_summary.dita
+2026-08-06 11:32:10,384 [INFO] utils.dita_schema_validator: [SchemaValidator] VALID    DocManager_Task_Understanding.dita
+2026-08-06 11:32:10,384 [INFO] utils.dita_schema_validator: [SchemaValidator] ── DONE ── schema_passed=True, valid=7/7
+2026-08-06 11:32:10,384 [INFO] layers.layer6_final_validation: L5 DTD schema pass=True valid=7/7
+2026-08-06 11:32:10,384 [INFO] pipeline.enrich_runner: [EnrichPipeline] Layer 6 — passed=True, accuracy=100%
+2026-08-06 11:32:10,384 [INFO] pipeline.enrich_runner: [EnrichPipeline] ── Post-Enrichment Structural Validation ──
+2026-08-06 11:32:10,384 [INFO] utils.structure_validator: [StructureValidator] Checking .ditamap topicref and mapref references
+2026-08-06 11:32:10,387 [INFO] utils.structure_validator: [StructureValidator] Checking for duplicate id attributes
+2026-08-06 11:32:10,388 [INFO] utils.structure_validator: [StructureValidator] Checking <xref> href targets
+2026-08-06 11:32:10,389 [INFO] utils.structure_validator: [StructureValidator] Checking for spaces in filenames and folder names
+2026-08-06 11:32:10,390 [INFO] utils.structure_validator: [StructureValidator] Running per-file DITA schema validation
+2026-08-06 11:32:10,391 [WARNING] utils.structure_validator: [StructureValidator] WARNING [missing_steps]: '6_summary/6_summary.dita' — <taskbody> has no <steps> or <steps-unordered> element
+2026-08-06 11:32:10,391 [WARNING] utils.structure_validator: [StructureValidator] WARNING [missing_steps]: '5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita' — <taskbody> has no <steps> or <steps-unordered> element
+2026-08-06 11:32:10,392 [WARNING] utils.structure_validator: [StructureValidator] WARNING [table_missing_title]: '5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita' — <table> #1 has no <title> element — required for accessibility and DITA compliance
+2026-08-06 11:32:10,392 [WARNING] utils.structure_validator: [StructureValidator] WARNING [missing_steps]: '4_my_task_in_docmanager/4_my_task_in_docmanager.dita' — <taskbody> has no <steps> or <steps-unordered> element
+2026-08-06 11:32:10,393 [WARNING] utils.structure_validator: [StructureValidator] WARNING [missing_steps]: '3_sample_migration_output_summary/3_sample_migration_output_summary.dita' — <taskbody> has no <steps> or <steps-unordered> element
+2026-08-06 11:32:10,393 [WARNING] utils.structure_validator: [StructureValidator] WARNING [table_missing_title]: '3_sample_migration_output_summary/3_sample_migration_output_summary.dita' — <table> #1 has no <title> element — required for accessibility and DITA compliance
+2026-08-06 11:32:10,393 [INFO] utils.structure_validator: [StructureValidator] Complete — CRITICAL=0, WARNING=6 | dita_files=7, broken_xml=0, empty=0, broken_dita_refs=0, broken_maprefs=0, orphans=0, duplicate_ids=0, broken_xrefs=0, filename_spaces=0
+2026-08-06 11:32:10,393 [INFO] pipeline.enrich_runner: [EnrichPipeline] Post-structural — CRITICAL=0, WARNING=6
+2026-08-06 11:32:10,394 [INFO] pipeline.enrich_runner: [EnrichPipeline] ── Post-Enrichment AI Content Quality Check ──
+2026-08-06 11:32:10,395 [INFO] utils.structure_validator: [EnrichmentQuality] Post-AI check — 0 issues in 7 files (CRITICAL=0, WARNING=0)
+2026-08-06 11:32:10,395 [INFO] pipeline.enrich_runner: [EnrichPipeline] AI content quality — CRITICAL=0, WARNING=0 (checks: shortdesc, keywords, indexterms)
+2026-08-06 11:32:10,395 [INFO] pipeline.enrich_runner: [EnrichPipeline] Fix report — backend_errors=0 | fixed_by_zone1=0, fixed_by_ai=9, remaining=2, ai_obligations_missed=0, new_by_ai=4
+2026-08-06 11:32:13,253 [INFO] pipeline.enrich_runner: [Validation] 1/14 — 1_background_where_docmanager_fits.dita
+2026-08-06 11:32:13,264 [INFO] pipeline.enrich_runner: [Validation] 2/14 — 2_end_to_end_flow.dita
+2026-08-06 11:32:13,339 [INFO] pipeline.enrich_runner: [Validation] 3/14 — 3_sample_migration_output_summary.dita
+2026-08-06 11:32:13,354 [INFO] pipeline.enrich_runner: [Validation] 4/14 — 4_my_task_in_docmanager.dita
+2026-08-06 11:32:13,476 [INFO] pipeline.enrich_runner: [Validation] 5/14 — 5_how_log_data_maps_to_docmanager_s_issue_sections.dita
+2026-08-06 11:32:13,487 [INFO] pipeline.enrich_runner: [Validation] 6/14 — 6_summary.dita
+2026-08-06 11:32:13,499 [INFO] pipeline.enrich_runner: [Validation] 7/14 — DocManager_Task_Understanding.dita
+2026-08-06 11:32:13,549 [INFO] pipeline.enrich_runner: [Validation] 8/14 — 1_background_where_docmanager_fits_map.ditamap
+2026-08-06 11:32:13,560 [INFO] pipeline.enrich_runner: [Validation] 9/14 — 2_end_to_end_flow_map.ditamap
+2026-08-06 11:32:13,569 [INFO] pipeline.enrich_runner: [Validation] 10/14 — 3_sample_migration_output_summary_map.ditamap
+2026-08-06 11:32:13,577 [INFO] pipeline.enrich_runner: [Validation] 11/14 — 4_my_task_in_docmanager_map.ditamap
+2026-08-06 11:32:13,586 [INFO] pipeline.enrich_runner: [Validation] 12/14 — 5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap
+2026-08-06 11:32:13,597 [INFO] pipeline.enrich_runner: [Validation] 13/14 — 6_summary_map.ditamap
+2026-08-06 11:32:13,609 [INFO] pipeline.enrich_runner: [Validation] 14/14 — docmanager_task_understanding.ditamap
+2026-08-06 11:32:13,614 [INFO] utils.validation_runner: [Validation] Done — files=14, violations=6 (errors=6, warnings=0)
+2026-08-06 11:32:13,614 [INFO] pipeline.enrich_runner: [EnrichPipeline] Validation — status=completed, violations=6, files_affected=6
+2026-08-06 11:32:13,618 [INFO] pipeline.enrich_runner: [EnrichPipeline] Auto-fix pass 1/3 — 6 violation(s) remaining
+2026-08-06 11:32:13,621 [INFO] utils.auto_fixer: [AutoFixer] Done — 0 file(s) fixed, 0 total fixes applied
+2026-08-06 11:32:13,622 [INFO] pipeline.enrich_runner: [EnrichPipeline] Auto-fix pass 1 — fixed 0 in 0 file(s)
+2026-08-06 11:32:13,626 [INFO] pipeline.enrich_runner: [EnrichPipeline] No deterministic fixes applied — stopping iteration
+2026-08-06 11:32:13,627 [INFO] pipeline.enrich_runner: [EnrichPipeline] Saved: _agent_report.json
+2026-08-06 11:32:13,627 [INFO] pipeline.enrich_runner: [EnrichPipeline] ── Layer 7: Suggestion Agent ──
+2026-08-06 11:32:13,640 [INFO] layers.layer7_fix_agent: L6/Suggest ── Started ──
+2026-08-06 11:32:13,640 [INFO] layers.layer7_fix_agent: L6/Suggest 12 issues (pre-dedup)
+2026-08-06 11:32:13,640 [INFO] layers.layer7_fix_agent: L6/Suggest 12 unique issues
+2026-08-06 11:32:13,641 [INFO] layers.layer7_fix_agent: L6/Suggest tmpl dtd_violation 1_background_where_docmanager_fits_map.ditamap
+2026-08-06 11:32:13,644 [INFO] layers.layer7_fix_agent: L6/Suggest tmpl dtd_violation 2_end_to_end_flow_map.ditamap
+2026-08-06 11:32:13,648 [INFO] layers.layer7_fix_agent: L6/Suggest tmpl dtd_violation 3_sample_migration_output_summary_map.ditamap
+2026-08-06 11:32:13,654 [INFO] layers.layer7_fix_agent: L6/Suggest tmpl dtd_violation 4_my_task_in_docmanager_map.ditamap
+2026-08-06 11:32:13,660 [INFO] layers.layer7_fix_agent: L6/Suggest tmpl dtd_violation 5_how_log_data_maps_to_docmanager_s_issue_sections_map.ditamap
+2026-08-06 11:32:13,665 [INFO] layers.layer7_fix_agent: L6/Suggest tmpl dtd_violation 6_summary_map.ditamap
+2026-08-06 11:32:13,668 [INFO] layers.layer7_fix_agent: L6/Suggest tmpl table_missing_title 5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita
+2026-08-06 11:32:13,674 [INFO] layers.layer7_fix_agent: L6/Suggest tmpl table_missing_title 3_sample_migration_output_summary/3_sample_migration_output_summary.dita
+2026-08-06 11:32:13,680 [INFO] layers.layer7_fix_agent: L6/Suggest tmpl missing_steps 6_summary/6_summary.dita
+2026-08-06 11:32:13,684 [INFO] layers.layer7_fix_agent: L6/Suggest tmpl missing_steps 5_how_log_data_maps_to_docmanager_s_issue_sections/5_how_log_data_maps_to_docmanager_s_issue_sections.dita
+2026-08-06 11:32:13,687 [INFO] layers.layer7_fix_agent: L6/Suggest tmpl missing_steps 4_my_task_in_docmanager/4_my_task_in_docmanager.dita
+2026-08-06 11:32:13,690 [INFO] layers.layer7_fix_agent: L6/Suggest tmpl missing_steps 3_sample_migration_output_summary/3_sample_migration_output_summary.dita
+2026-08-06 11:32:13,694 [INFO] layers.layer7_fix_agent: L6/Suggest ✓ saved 12 suggestions
+2026-08-06 11:32:13,695 [INFO] layers.layer7_fix_agent: L6/Suggest ── Done ──
+2026-08-06 11:32:13,695 [INFO] pipeline.enrich_runner: [EnrichPipeline] Layer 7 — suggestions_generated=12
+2026-08-06 11:32:13,700 [INFO] pipeline.enrich_runner: [EnrichPipeline] Final element counts (post-enrichment): {'ol': 0, 'ul': 2, 'table': 2, 'image': 0, 'crosslink': 0, 'hyperlink': 0, 'concept': 3, 'task': 4, 'reference': 0, 'topic': 0}
+2026-08-06 11:32:13,702 [INFO] pipeline.enrich_runner: [EnrichPipeline] Saved: _agent_report.json
+2026-08-06 11:32:13,702 [INFO] pipeline.enrich_runner: [EnrichPipeline] Saved: pre_enrichment.json
+2026-08-06 11:32:13,704 [INFO] pipeline.enrich_runner: [EnrichPipeline] Saved: post_enrichment.json
+2026-08-06 11:32:13,704 [INFO] pipeline.enrich_runner: [EnrichPipeline] Summary log written: ai_enrichment_summary.log
+2026-08-06 11:32:13,704 [INFO] pipeline.enrich_runner: [EnrichPipeline] migration_summary.log updated with AI enrichment values
+2026-08-06 11:32:13,721 [INFO] pipeline.enrich_runner: [EnrichPipeline] Raw backup deleted after successful enrichment

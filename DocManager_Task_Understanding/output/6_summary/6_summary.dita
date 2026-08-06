@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA 2.x Task//EN" "task.dtd">
+<task id="id_6_summary" xml:lang="en-us">
+   <title>6. Summary</title>
+   <shortdesc>In short: migration converts source documents into DITA and logs whatever it could not fully</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>Summary</keyword>
+        <keyword>migration</keyword>
+        <keyword>DocManager</keyword>
+        <keyword>still</keyword>
+        <keyword>Issues</keyword>
+        <keyword>Schema</keyword>
+        <indexterm>Summary</indexterm>
+        <indexterm>migration</indexterm>
+        <indexterm>DocManager</indexterm>
+      </keywords>
+      <prodinfo>
+        <prodname></prodname>
+      </prodinfo>
+    </metadata>
+  </prolog>
+   <taskbody>  <context>
+    <p>In short: migration converts source documents into DITA and logs whatever it could not fully resolve. DocManager consumes that repository output, and my job is to read those logs, determine which issues genuinely still need human attention, and route each one into the correct category — Semantic Issues, Schema Warnings, Schema Errors, Broken Links, or Missing Metadata — inside DocManager's Issues section. This gives reviewers a clear, categorized view of exactly what still needs to be fixed after automated migration.</p>
+  </context></taskbody>
+</task>
